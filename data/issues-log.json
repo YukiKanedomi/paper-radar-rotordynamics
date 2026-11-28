@@ -17287,6 +17287,107 @@
     "note": "foil のOA全文が取れない日が続いています（11-22〜28 は、公開できた日がありません）。"
    },
    "afterword": "— 編集担当より\n今日も出版社のページが開けず、お休みになりました。調べていて気づいたのは、foil bearing の最新論文は出版社サイトにしか本文がなく、プレプリントで読める経路がほとんどない、ということです。読めなかったものを無理に埋めず、読めなかったと書くほうが、このアプリには合っていると思います。"
+  },
+  {
+   "date": "2026-11-29",
+   "status": "skipped",
+   "headline": "お休み：foil・rotor のOA全文が出版社ブロックと崩れたOCRで使えず、前号のまま",
+   "intro": "今日も foil 最新枠には MDPI（Lubricants）・Wiley（Journal of Tribology・PAMM）・Elsevier（Tribology and Interfaces）のOA論文が並びましたが、本文の取得はすべて 403 でした（MDPI は閲覧用の見た目を変えた取得でも同じ、Elsevier の doi.org 経由は転送ページ止まり）。代わりに NASA NTRS の未配信分を探し、foil では Mini-BRU/BIPS の箔軸受開発報告（1978、約150ページ）、rotor では Moore らの『ロータダイナミック不安定の能動フィードバック制御の実現性』（1980）の全文テキストを取れました。ただ、どちらもスキャンOCRの崩れが大きく、式・表・図の対応や逐語引用を保証できません。foil のもう1本（Tech Briefs 記事）は製作法の短報で中身が薄く、ほかの NTRS 候補は既に配信済みでした。崩れた本文から全文ベースで書くのは §0 に反するため、作り込みには進まず前号のままにしました。",
+   "picked": [],
+   "aside": [
+    {
+     "title": "見送り：foil のOA候補",
+     "note": "Static and Dynamic Characteristics of a Two-Pad Gas Foil Journal Bearing（MDPI）、Two-Dimensional Plate Model Perturbation for Calculation of Stiffness and Damping Coefficients of Foil Bearings（Wiley）、Transient Simulation of Elastic Foil Structures in Bump-foil Bearings（Wiley）、Comparative Study of the Nonlinear Static and Dynamic Axial Behavior of Rotors on Gas Thrust Bearings（Elsevier）は本文が取れませんでした。NTRS の Mini-BRU/BIPS Foil Bearing Development は全文テキストはあるものの、OCRの崩れと分量のため忠実に作り込めると判断できませんでした。"
+    },
+    {
+     "title": "見送り：rotor のOA候補",
+     "note": "Effects of Mushroom-Shaped Tooth Wear on Labyrinth Seal Performance and Rotor–Bearing System Dynamics（MDPI）と Investigation into the dynamic behaviour of rotors supported on starved bearings（Elsevier）は本文が取れず、NTRS の Moore らの論文は OCR が崩れていました。"
+    },
+    {
+     "title": "忠実性チェックの回数",
+     "note": "作り込みに進まなかったため、faithfulness-check は 0 体です。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv + OpenAlex（最新枠）— foil",
+      "scope": "arXiv＋OpenAlex新着",
+      "terms": [
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing"
+      ],
+      "hits": 22,
+      "note": "OA18／抄録4。arXiv は他分野ばかりで、軸受の候補は OpenAlex 新着のみ。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— foil",
+      "scope": "被引用順 2ページ目",
+      "terms": [
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing"
+      ],
+      "hits": 9,
+      "note": "OA0／抄録9。"
+     },
+     {
+      "name": "arXiv + OpenAlex（最新枠）— rotor",
+      "scope": "arXiv＋OpenAlex新着",
+      "terms": [
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed"
+      ],
+      "hits": 11,
+      "note": "OA7／抄録4。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— rotor",
+      "scope": "被引用順 2ページ目",
+      "terms": [
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration"
+      ],
+      "hits": 10,
+      "note": "OA1／抄録9。OAの1件は糸状弾性体の物理で軸受・ロータ主題ではありませんでした。"
+     },
+     {
+      "name": "NASA NTRS（補足検索）",
+      "scope": "全文取得の代替経路（foil／rotor）",
+      "terms": [
+       "foil bearing",
+       "gas bearing rotor",
+       "rotordynamic",
+       "rotor whirl instability",
+       "seal rotordynamic coefficients",
+       "critical speed rotor",
+       "gas foil bearing rotordynamic",
+       "foil air bearing",
+       "compliant foil bearing",
+       "oil-free turbomachinery",
+       "bump foil"
+      ],
+      "hits": 0,
+      "note": "件数は未集計。未配信で全文PDFがあるものは、OCRの崩れた旧報告書か短報が中心でした。"
+     }
+    ],
+    "note": "本文が取れない日が続いています（11-22〜29）。"
+   },
+   "afterword": "— 編集担当より\n今日は全文テキストが手元に届いたのに、読んでみるとOCRで文が入れ替わっていて、そのまま要約すると嘘が混ざりそうでした。取れたことと使えることは別なのだな、と感じました。1980年の制御の論文が、スピーカー用モーターで軸受を支える構想だったという点は、読めた範囲で面白かったです。"
   }
  ]
 }
