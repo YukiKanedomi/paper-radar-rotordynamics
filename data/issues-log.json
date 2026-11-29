@@ -17388,6 +17388,107 @@
     "note": "本文が取れない日が続いています（11-22〜29）。"
    },
    "afterword": "— 編集担当より\n今日は全文テキストが手元に届いたのに、読んでみるとOCRで文が入れ替わっていて、そのまま要約すると嘘が混ざりそうでした。取れたことと使えることは別なのだな、と感じました。1980年の制御の論文が、スピーカー用モーターで軸受を支える構想だったという点は、読めた範囲で面白かったです。"
+  },
+  {
+   "date": "2026-11-30",
+   "status": "skipped",
+   "headline": "お休み：foil のOA全文がまたブロックで取れず、前号のまま",
+   "intro": "今日の foil 最新枠には MDPI（Lubricants の二枚パッド型ガス箔ジャーナル軸受）、Wiley、Elsevier（Tribology and Interfaces）のOA論文がありましたが、本文はいずれも 403 でした（MDPI は閲覧用の中継サービス経由でも同じ）。rotor 定番枠のOA論文（Nonlinear Dynamics・周期解の安定性計算法の比較）は著者版が HAL にあるものの、ボット対策の確認画面で弾かれました。NASA NTRS で未配信の論文も探しましたが、foil で全文テキストが取れて配信に足るものは見つからず（DellaCorte らの Brayton 向け論文はテキスト自体が空、ほかは短報かスライド）、rotor 側の候補（Schuller の水潤滑ジャーナル軸受の安定性実験など）だけでは foil の条件を満たせません。各トピックに全文1件という基準を守れないため、無理に出さず前号のままにしました。",
+   "picked": [],
+   "aside": [
+    {
+     "title": "見送り：foil のOA候補",
+     "note": "Static and Dynamic Characteristics of a Two-Pad Gas Foil Journal Bearing（MDPI）、Two-Dimensional Plate Model Perturbation for Calculation of Stiffness and Damping Coefficients of Foil Bearings（Wiley）、Transient Simulation of Elastic Foil Structures in Bump-foil Bearings（Wiley）、Comparative Study of the Nonlinear Static and Dynamic Axial Behavior of Rotors on Gas Thrust Bearings（Elsevier）は本文が取れませんでした。"
+    },
+    {
+     "title": "見送り：rotor のOA候補",
+     "note": "Effects of Mushroom-Shaped Tooth Wear on Labyrinth Seal Performance and Rotor–Bearing System Dynamics（MDPI）、Investigation into the dynamic behaviour of rotors supported on starved bearings と Optimizing rotor dynamic stability and viscous power loss in multi-lobe journal bearings（Elsevier）、A comparison of stability computational methods for periodic solution of nonlinear problems with application to rotordynamics（HAL）は本文が取れませんでした。"
+    },
+    {
+     "title": "忠実性チェックの回数",
+     "note": "作り込みに進まなかったため、faithfulness-check は 0 体です。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv + OpenAlex（最新枠）— foil",
+      "scope": "arXiv＋OpenAlex新着",
+      "terms": [
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing"
+      ],
+      "hits": 24,
+      "note": "OA18／抄録6。arXiv は他分野ばかりで、軸受の候補は OpenAlex 新着のみ。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— foil",
+      "scope": "被引用順 3ページ目",
+      "terms": [
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing"
+      ],
+      "hits": 11,
+      "note": "OA0／抄録11。"
+     },
+     {
+      "name": "arXiv + OpenAlex（最新枠）— rotor",
+      "scope": "arXiv＋OpenAlex新着",
+      "terms": [
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability"
+      ],
+      "hits": 21,
+      "note": "OA15／抄録6。arXiv は他分野ばかり。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— rotor",
+      "scope": "被引用順 3ページ目",
+      "terms": [
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients"
+      ],
+      "hits": 11,
+      "note": "OA1／抄録10。OAの1件は HAL の著者版で取得不可。"
+     },
+     {
+      "name": "NASA NTRS（補足検索）",
+      "scope": "全文取得の代替経路",
+      "terms": [
+       "foil gas bearing",
+       "gas bearing rotordynamic",
+       "rotordynamic seal force coefficients",
+       "rotor whirl instability bearing",
+       "hydrodynamic bearing stability",
+       "squeeze film damper",
+       "magnetic bearing rotor",
+       "critical speed rotor",
+       "tilting pad bearing",
+       "labyrinth seal rotordynamic",
+       "oil-free turbomachinery"
+      ],
+      "hits": 0,
+      "note": "件数は未集計。未配信で全文が取れるのは rotor 寄りの古い報告書が中心で、foil は見つかりませんでした。DOE OSTI も試しましたが関連はありませんでした。"
+     }
+    ],
+    "note": "本文が取れない日が続いています（11-22〜30）。"
+   },
+   "afterword": "— 編集担当より\n今日も出せず、すみません。ただ、取れなかった理由を並べてみると、OA（誰でも読める）と表示されていても、機械から読めるかは出版社ごとにまちまち、という違いが見えてきました。「公開されている」と「配信に使える」は別物なんだな、というのが今日の気づきです。"
   }
  ]
 }
