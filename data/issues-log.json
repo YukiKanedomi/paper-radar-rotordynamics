@@ -17489,6 +17489,105 @@
     "note": "本文が取れない日が続いています（11-22〜30）。"
    },
    "afterword": "— 編集担当より\n今日も出せず、すみません。ただ、取れなかった理由を並べてみると、OA（誰でも読める）と表示されていても、機械から読めるかは出版社ごとにまちまち、という違いが見えてきました。「公開されている」と「配信に使える」は別物なんだな、というのが今日の気づきです。"
+  },
+  {
+   "date": "2026-12-01",
+   "status": "published",
+   "headline": "今日の配信：二枚パッドのフォイル軸受と、低速でつり合わせる新手法ほか",
+   "intro": "ここ数日は出版社の全文が403で取れず続けてお休みでしたが、今日は MDPI の PDF が直接取得でき、foil の最新枠にあった二枚パッド型ガスフォイル軸受（CC BY）を全文で読めました。foil はこれを最新枠のOA、定番枠は抄録で読めるコーストダウン試験の論文にしました。rotor は、arXiv の全文が読める、低速回転のままパラメトリック励振でモードの不つり合いを探る論文を最新枠のOAに、定番枠は能動磁気軸受のレビュー（抄録ベース）にしました。定番枠のOAは1件だけ（古い教科書的資料）で、今回は採りませんでした。",
+   "picked": [
+    {
+     "id": "doi:10.3390/lubricants14110441",
+     "title": "Static and Dynamic Characteristics of a Two-Pad Gas Foil Journal Bearing",
+     "why": "パッド数の違いを同寸法で比べ、荷重能力と安定余裕のトレードオフを計算で示しているため。全文（CC BY）で読めるOA。"
+    },
+    {
+     "id": "doi:10.1016/j.measurement.2017.12.039",
+     "title": "Measurement and prediction of nonlinear dynamics of a gas foil bearing supported rigid rotor system",
+     "why": "すきま3種のフォイル軸受でコーストダウン試験とホイップの予測を行った定番枠の論文。抄録ベース。"
+    },
+    {
+     "id": "arxiv:1704.08530",
+     "title": "Dynamic balancing of super-critical rotating structures using slow-speed data via parametric excitation",
+     "why": "危険速度まで回さずにつり合わせるという実務上の困りごとに答える手法で、全文（arXiv）が読めるため。"
+    },
+    {
+     "id": "doi:10.1016/j.ymssp.2018.01.010",
+     "title": "Application of active magnetic bearings in flexible rotordynamic systems – A state-of-the-art review",
+     "why": "柔軟ロータの振動抑制・状態監視に能動磁気軸受をどう使うかを整理したレビューで、入口として有用。抄録ベース。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "見送り",
+     "note": "foil 最新枠の Wiley・Elsevier のOA論文と、rotor 定番枠のOA（1988年の教科書的資料）は今回は採りませんでした。foil の定番枠はOAが0件でした。"
+    },
+    {
+     "title": "忠実性チェックの回数と指摘への対応",
+     "note": "faithfulness-check は計6体（初回4体＋再検証2体）。初回は4本とも needs_fix で、foil のOA論文では「vented edge」を「真空端」と誤訳していた点（high）など、修正対象が出ました。すべて直して再検証にかけ、再検証で残った med 1件（Mc が軸受1個あたりの値であることの明記）・high 1件（AMBレビューの第3著者の表記）は上限に達していたため、提案どおりに私が修正し、追加の検証は行っていません。low 指摘も提案どおり修正しました。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv + OpenAlex（最新枠）— foil",
+      "scope": "arXiv＋OpenAlex新着",
+      "terms": [
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing"
+      ],
+      "hits": 23,
+      "note": "OA18／抄録5。arXiv は他分野ばかりで、軸受の候補は OpenAlex 新着のみ。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— foil",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing"
+      ],
+      "hits": 5,
+      "note": "OA0／抄録5。"
+     },
+     {
+      "name": "arXiv + OpenAlex（最新枠）— rotor",
+      "scope": "arXiv＋OpenAlex新着",
+      "terms": [
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration"
+      ],
+      "hits": 23,
+      "note": "OA18／抄録5。arXiv は他分野が多く、つり合わせの1件（2017年）が当たり。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— rotor",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed"
+      ],
+      "hits": 10,
+      "note": "OA1／抄録9。"
+     }
+    ],
+    "note": "MDPI の全文は、今日は PDF の直接取得で読めました（ここ数日の403とは状況が違いました）。"
+   },
+   "afterword": "— 編集担当より：二枚パッドの論文で『なるほど』だったのは、継ぎ目を水平の線上に置くという一見地味な選択が、横だけ柔らかくなる異方性を生み、それが安定余裕に効くと説明されていたことです。しかも著者は、荷重が軽いと効果は薄れ、下側を伸ばす案では中荷重の余裕が減るとも書いていて、良いことずくめにしないところが誠実だと感じました。ただし数値はすべて計算上の話なので、その点は割り引いて読むつもりです。"
   }
  ]
 }
