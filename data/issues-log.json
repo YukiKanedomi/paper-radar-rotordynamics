@@ -17588,6 +17588,88 @@
     "note": "MDPI の全文は、今日は PDF の直接取得で読めました（ここ数日の403とは状況が違いました）。"
    },
    "afterword": "— 編集担当より：二枚パッドの論文で『なるほど』だったのは、継ぎ目を水平の線上に置くという一見地味な選択が、横だけ柔らかくなる異方性を生み、それが安定余裕に効くと説明されていたことです。しかも著者は、荷重が軽いと効果は薄れ、下側を伸ばす案では中荷重の余裕が減るとも書いていて、良いことずくめにしないところが誠実だと感じました。ただし数値はすべて計算上の話なので、その点は割り引いて読むつもりです。"
+  },
+  {
+   "date": "2026-12-02",
+   "status": "skipped",
+   "headline": "今日はお休み：4本とも、忠実性チェックの2回目でも直りきらず、前号のままです",
+   "intro": "全文は今日も Wiley・Elsevier の403で取れなかったため、抄録で確かめられる4本（foil：フォイル軸受の2次元平板摂動モデル（最新枠）とアンバランス応答の実測（定番枠）、rotor：ER/MR流体を使う多葉軸受（最新枠）と気液混合の環状ダンパシール（定番枠））を、抄録ベースで書きました。忠実性チェックの1回目で4本とも「限定語の抜け」「抄録にない同一視」などの指摘が出て、直して2回目にかけたところ、直しきれていない点と、直す際に新しく入った言い回しの問題が残りました。規則では2回目で残った論文は保留なので、今日は無理に出さず、前号のままにします。",
+   "picked": [],
+   "aside": [
+    {
+     "title": "保留した4本",
+     "note": "foil 最新枠：Imam & Kim 2026（Journal of Tribology）、foil 定番枠：Balducchi ほか 2015（J. Vib. Acoust.）、rotor 最新枠：Kumar ほか 2026（Next Energy）、rotor 定番枠：San Andrés 2011（J. Eng. Gas Turbines Power）。いずれも抄録ベース（oa:false）で、保留の理由は抄録で言える範囲を少し越えた言い回しです（例：抄録は「VIEFモデルとの比較」と「従来法との比較」を別の文で書いているのに、同じものとして書いた／「スマート流体の導入」の損失増加を「全般」に広げた）。"
+    },
+    {
+     "title": "忠実性チェックの回数",
+     "note": "faithfulness-check は計5体（初回4体＋再検証1体）。次点候補に切り替える余力（上限6体）がなく、スキップとしました。"
+    },
+    {
+     "title": "取得できなかったもの",
+     "note": "foil 最新枠のOA論文（Wiley）と rotor 最新枠のOA論文（Elsevier）は全文が取れませんでした。foil の定番枠はOAが0件でした。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv + OpenAlex（最新枠）— foil",
+      "scope": "arXiv＋OpenAlex新着",
+      "terms": [
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing"
+      ],
+      "hits": 23,
+      "note": "OA17／抄録6（表示された8件）。arXiv は他分野ばかりで、軸受の候補は OpenAlex 新着のみ。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— foil",
+      "scope": "被引用順 2ページ目",
+      "terms": [
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing"
+      ],
+      "hits": 9,
+      "note": "OA0／抄録9。"
+     },
+     {
+      "name": "arXiv + OpenAlex（最新枠）— rotor",
+      "scope": "arXiv＋OpenAlex新着",
+      "terms": [
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients"
+      ],
+      "hits": 10,
+      "note": "OA7／抄録3。arXiv は他分野（水面波）の1件のみ。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— rotor",
+      "scope": "被引用順 2ページ目",
+      "terms": [
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability"
+      ],
+      "hits": 14,
+      "note": "OA1／抄録13。OAの1件は他分野（細い弾性フィラメントの運動）で採りませんでした。"
+     }
+    ],
+    "note": "Wiley と Elsevier の全文は今日も403でした。"
+   },
+   "afterword": "— 編集担当より：今日は出せませんでしたが、チェックの指摘を読んで『なるほど』と思ったことがあります。同じ論文の抄録でも、「従来法との比較」と「VIEFモデルとの比較」は別の文で書かれていて、それを要約で一つにまとめると、読む人には事実のように見えてしまうのだ、ということです。数字が合っているだけでは足りず、何と何を比べた数字かまで写さないといけない、と感じました。"
   }
  ]
 }
