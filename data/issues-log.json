@@ -17670,6 +17670,109 @@
     "note": "Wiley と Elsevier の全文は今日も403でした。"
    },
    "afterword": "— 編集担当より：今日は出せませんでしたが、チェックの指摘を読んで『なるほど』と思ったことがあります。同じ論文の抄録でも、「従来法との比較」と「VIEFモデルとの比較」は別の文で書かれていて、それを要約で一つにまとめると、読む人には事実のように見えてしまうのだ、ということです。数字が合っているだけでは足りず、何と何を比べた数字かまで写さないといけない、と感じました。"
+  },
+  {
+   "date": "2026-12-03",
+   "status": "published",
+   "headline": "今日の配信：キノコ状に摩耗したラビリンスシールと、フォイル軸受の動特性の実験ほか",
+   "intro": "昨日はお休みでしたが、今日は rotor の最新枠にあった MDPI（Lubricants）の論文が全文で取得できたので、これを OA 全文で読みました。ラビリンスシールの歯先が「キノコ状」にすり減ったとき、漏れだけでなくロータの共振や自励振動がどう変わるかを、流体計算とロータの計算をつないで調べた論文です。foil は、Wiley と Elsevier の全文が今日も 403 で取れなかったため、2件とも抄録ベース（oa:false）です（最新枠：大型ハイブリッドガスフォイルスラスト軸受の計算、定番枠：メタルメッシュフォイル軸受の加振試験）。rotor の定番枠は、1962年のプロペラ・ナセルのホワール・フラッターで、こちらも抄録ベースです。抄録ベースの3本は、抄録に書かれた範囲だけで、控えめに書いています。",
+   "picked": [
+    {
+     "id": "doi:10.1016/j.tribin.2026.100023",
+     "title": "Comparative Study of the Nonlinear Static and Dynamic Axial Behavior of Rotors on Gas Thrust Bearings including Surface Compliance and Pressurized Gas Injection",
+     "why": "静圧の気体噴射を足したスラストフォイル軸受の起動・停止や高速での挙動を、4つの潤滑領域で比べた最新の計算研究で、フォイル軸受の主題に近いため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1115/1.4004112",
+     "title": "Metal Mesh Foil Bearing: Effect of Motion Amplitude, Rotor Speed, Static Load, and Excitation Frequency on Force Coefficients",
+     "why": "剛性・減衰（力係数）を実際に加振して測る実験で、動特性係数が主題のため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.3390/lubricants14110437",
+     "title": "Effects of Mushroom-Shaped Tooth Wear on Labyrinth Seal Performance and Rotor–Bearing System Dynamics",
+     "why": "シール力が危険速度・共振・オイルホワールにどう効くかという、ロータダイナミクスの主役の話題で、全文（CC BY）が読めるため。OA。"
+    },
+    {
+     "id": "doi:10.2514/8.9417",
+     "title": "Propeller-Nacelle Whirl Flutter",
+     "why": "「ホワール型の不安定」の古典として、定番枠から選んだ。1962年の論文で、抄録ベース。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "保留した1本（foil 定番枠）",
+     "note": "Lee・Kim・Kim 2009（Tribology Transactions）のクーロン摩擦を考慮したフォイルジャーナル軸受のアンバランス応答は、抄録ベースで書きましたが、忠実性チェックの2回目でも med 指摘が残ったため保留しました。理由は、抄録では別々の文である「パラメータスタディ」と「アンバランス応答の予測」を一つの結果にまとめた書き方、計算上の観察である限定の抜け、図の注記の不具合です。次点として、同じ定番枠の San Andrés & Chirathadam 2011 に切り替えました。"
+    },
+    {
+     "title": "見送り・取得できなかったもの",
+     "note": "foil 最新枠の Imam & Kim 2026（Wiley、昨日保留した論文）は、今日は採りませんでした。rotor 最新枠の Elsevier の OA 論文（油が足りない軸受の実験）は、全文が取れず（403）、採っていません。foil の定番枠は OA が0件で、Elsevier の論文の多くは抄録も取得できませんでした。"
+    },
+    {
+     "title": "忠実性チェックの回数と指摘への対応",
+     "note": "faithfulness-check は計5体（初回2体＋再検証2体＋次点の初回1体）。初回は OA 論文で high 1件（危険速度が「シール無しの値に近づく」と書いた誤り）と med、抄録ベースで med が出て、すべて直しました。2回目は OA 論文・foil 最新枠・rotor 定番枠が med 以下でした。low 指摘は提案に沿って修正しました（OA 論文は12件のうち主要な9件。用語の見出し語は既存の用語と表記をそろえるため据え置き、条件の書き添えの一部は文脈で足りると判断して残しました）。他の3本の low も主なものを修正し、追加の再検証はしていません。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv + OpenAlex（最新枠）— foil",
+      "scope": "arXiv＋OpenAlex新着",
+      "terms": [
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing"
+      ],
+      "hits": 8,
+      "note": "OA3／抄録5（表示された8件）。arXiv は他分野ばかりで、軸受の候補は OpenAlex 新着のみ。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— foil",
+      "scope": "被引用順 3ページ目",
+      "terms": [
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing"
+      ],
+      "hits": 14,
+      "note": "OA0／抄録14（表示された14件）。"
+     },
+     {
+      "name": "arXiv + OpenAlex（最新枠）— rotor",
+      "scope": "arXiv＋OpenAlex新着",
+      "terms": [
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed"
+      ],
+      "hits": 10,
+      "note": "OA6／抄録4（表示された10件）。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— rotor",
+      "scope": "被引用順 3ページ目",
+      "terms": [
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration"
+      ],
+      "hits": 14,
+      "note": "OA0／抄録14（表示された14件）。"
+     }
+    ],
+    "note": "抄録は、OpenAlex の抄録情報と Crossref で確かめました。MDPI の全文は、今日はページ（HTML）を直接取得できました。Wiley と ScienceDirect は今日も 403 でした。既配信 452 件は除外済みです。"
+   },
+   "afterword": "— 編集担当より：キノコ状に摩耗したシールの論文で「なるほど」だったのは、同じ摩耗なのに、4800 rpm で同期成分は減り、半回転数付近の成分は増える、と指標によって逆向きに動くことでした。著者らが、漏れ・同期振動・亜同期の安定性をあわせて見るべきだと結論づけるのも納得です。ただし、これは摩耗後の形を与えた計算で、摩耗したシールを含む系の実験での確認は書かれていないので、数字は「計算上こうなる」として読むつもりです。1962年のホワール・フラッターは抄録しか読めておらず、結論は分からないままなので、ここでは何も言わずにおきます。"
   }
  ]
 }
