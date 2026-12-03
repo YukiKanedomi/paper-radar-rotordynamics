@@ -616,8 +616,7 @@
        "Crossref abstract照会",
        "OpenAlex abstract_inverted_index照会"
       ],
-      "hits": 0,
-      "note": "本命候補2件（Li et al. IJTS、Pesthy & Tóth-Nagy MSSP）はUnpaywallでOA表示だったが、ScienceDirectアクセスが403（Cloudflare）で全滅。Crossref/OpenAlex/Semantic Scholarのいずれにも抄録データが登録されておらず、代替候補への切り替えを判断した。"
+            "note": "本命候補2件（Li et al. IJTS、Pesthy & Tóth-Nagy MSSP）はUnpaywallでOA表示だったが、ScienceDirectアクセスが403（Cloudflare）で全滅。Crossref/OpenAlex/Semantic Scholarのいずれにも抄録データが登録されておらず、代替候補への切り替えを判断した。"
      },
      {
       "name": "NASA Technical Reports Server（NTRS）直接検索",
@@ -17773,6 +17772,122 @@
     "note": "抄録は、OpenAlex の抄録情報と Crossref で確かめました。MDPI の全文は、今日はページ（HTML）を直接取得できました。Wiley と ScienceDirect は今日も 403 でした。既配信 452 件は除外済みです。"
    },
    "afterword": "— 編集担当より：キノコ状に摩耗したシールの論文で「なるほど」だったのは、同じ摩耗なのに、4800 rpm で同期成分は減り、半回転数付近の成分は増える、と指標によって逆向きに動くことでした。著者らが、漏れ・同期振動・亜同期の安定性をあわせて見るべきだと結論づけるのも納得です。ただし、これは摩耗後の形を与えた計算で、摩耗したシールを含む系の実験での確認は書かれていないので、数字は「計算上こうなる」として読むつもりです。1962年のホワール・フラッターは抄録しか読めておらず、結論は分からないままなので、ここでは何も言わずにおきます。"
+  },
+  {
+   "date": "2026-12-04",
+   "status": "published",
+   "headline": "今日の配信：モータの磁気の引っぱりは「負のばね」になる、ほか（フォイル軸受の摩耗と高速の限界、回転機械の故障8種）",
+   "intro": "今日は rotor の最新枠で、CC BY の出版社PDFが全文で読める論文（高速モータスピンドルの不平衡磁気吸引力）が見つかったので、これを OA 全文で読みました。foil の2本と rotor の定番枠は、出版社の全文が取れないため抄録ベース（oa:false）です。foil は今号の2本とも抄録ベースです。抄録ベースの3本は、抄録に書かれた範囲だけで、控えめに書いています。collect.mjs の定番枠は Elsevier の論文が多く、抄録そのものが取得できなかったため、OpenAlex を直接引いて抄録のある定番を探しました。",
+   "picked": [
+    {
+     "id": "doi:10.1002/jegt.70008",
+     "title": "Static and Dynamic Characteristics of a Multipad Bump Foil Gas Bearing Under Repeated Start–Stop Cycle Wear",
+     "why": "起動・停止の摩耗が積み重なったときの浮上速度・負荷容量・剛性/減衰係数の変化を計算で追う、フォイル軸受の最新の話題のため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1115/1.2197851",
+     "title": "Limits for High-Speed Operation of Gas Foil Bearings",
+     "why": "回転数が無限大の極限で、最大荷重・剛性が簡単な式で出て交差剛性がゼロになる、という筋のよい定番の解析のため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.37128/2306-8744-2026-4-1",
+     "title": "Effect of Negative Electromagnetic Stiffness on Dynamics of an Eccentric Rotor in a High-Speed Motorized Spindle",
+     "why": "磁気の力を「加振力」でなく「負のばね」と見て、危険速度のずれや追加の共振を説明する、ロータダイナミクスらしい切り口で、全文（CC BY）が読めるため。OA。"
+    },
+    {
+     "id": "doi:10.1155/2013/856865",
+     "title": "Rotordynamic Faults: Recent Advances in Diagnosis and Prognosis",
+     "why": "アンバランス、ラブ、流体起因の不安定など、回転機械の代表的な故障を一度に見渡せる定番枠の論文として。本文は取得できず抄録ベース。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "保留した1本（rotor 定番枠）",
+     "note": "Brennen & Acosta 2006（流体が起こすロータダイナミックな力と不安定）は抄録ベースで書きましたが、忠実性チェックの2回目に med 指摘が1件残ったため保留しました（抄録は「ホワール不安定の大きさが予想と許容限度を超えた」と述べるのに、「想定外の不安定」と書いていた点）。次点として Walker ほか 2013 に切り替え、こちらは2ラウンドで通りました。"
+    },
+    {
+     "title": "見送り・取得できなかったもの",
+     "note": "foil の定番枠は OA が0件で、Elsevier の論文は抄録も取得できませんでした（OpenAlex・Crossref・Semantic Scholar のいずれにも抄録なし、ScienceDirect は403）。rotor の定番枠の Rotordynamics of Turbomachinery（Vance 1988）は書籍で、本文を確かめられないため採っていません。"
+    },
+    {
+     "title": "忠実性チェックの回数と指摘への対応",
+     "note": "faithfulness-check は計6体（初回2体＋再検証2体＋次点の初回と再検証）。初回は OA 論文で high 4件（式(21)の符号の落ち、1X を「2回転成分」と書いた誤り、2ω_e の項を含む成分を「一定」と書いた点、引用文献の年）と med、抄録ベースで med が出て、すべて全欄を直しました。low 指摘（OA 論文3件・Li 3件・Kim & San Andrés 2件・Walker 1件）も提案どおり修正しました。Walker の用語「ラブ（ロータ・ステータ接触）」だけは、既存の用語と表記をそろえて関係マップでノードが分裂しないよう、見出し語を据え置きました（定義の側に「一般的な説明」の印あり）。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv + OpenAlex（最新枠）— foil",
+      "scope": "arXiv＋OpenAlex新着",
+      "terms": [
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients"
+      ],
+      "hits": 23,
+      "note": "OA16／抄録7。arXiv は流体・制御など他分野ばかりで、軸受の候補は OpenAlex 新着のみ。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— foil",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing"
+      ],
+      "hits": 4,
+      "note": "OA0／抄録4。いずれも抄録が取得できず、下の直接検索で補った。"
+     },
+     {
+      "name": "arXiv + OpenAlex（最新枠）— rotor",
+      "scope": "arXiv＋OpenAlex新着",
+      "terms": [
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability"
+      ],
+      "hits": 11,
+      "note": "OA3／抄録8。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— rotor",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients"
+      ],
+      "hits": 5,
+      "note": "OA1／抄録4。1件は他分野（統計）の論文。"
+     },
+     {
+      "name": "OpenAlex 直接検索（定番の補い）",
+      "scope": "抄録あり・被引用順（上位25件×2ページ）",
+      "terms": [
+       "foil bearing",
+       "gas foil journal bearing",
+       "rotordynamic instability",
+       "seal rotordynamic",
+       "journal bearing whirl"
+      ],
+      "hits": 0,
+      "note": "件数は未集計（既配信を除いて有望な候補を目視で選んだ）。Kim & San Andrés 2006 と Walker ほか 2013 はここから採用。"
+     }
+    ],
+    "note": "抄録は OpenAlex の抄録情報と Crossref で確かめました。Goroshko & Zembytska 2026 は出版社PDF（CC BY 4.0）から本文を取得し、式は画像でも確認しました。"
+   },
+   "afterword": "— 編集担当より\n今回いちばん「なるほど」と思ったのは、モータの磁気の引っぱりを、力ではなく「ばね」として見る、という発想でした。ずれた向きにさらにずらす力は、ばねの強さがマイナスになったものと書ける。そうすると、全体の硬さが下がって危険速度が動く、という話に一本でつながる——と、この論文は計算で示しています。同じ「回る機械」の話でも、力として見るか、ばねとして見るかで、見える景色が変わるのが面白いと思いました（計算のみの研究で、実機の試験は載っていない点は、紹介のとおりです）。"
   }
  ]
 }
