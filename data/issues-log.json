@@ -616,7 +616,7 @@
        "Crossref abstract照会",
        "OpenAlex abstract_inverted_index照会"
       ],
-            "note": "本命候補2件（Li et al. IJTS、Pesthy & Tóth-Nagy MSSP）はUnpaywallでOA表示だったが、ScienceDirectアクセスが403（Cloudflare）で全滅。Crossref/OpenAlex/Semantic Scholarのいずれにも抄録データが登録されておらず、代替候補への切り替えを判断した。"
+      "note": "本命候補2件（Li et al. IJTS、Pesthy & Tóth-Nagy MSSP）はUnpaywallでOA表示だったが、ScienceDirectアクセスが403（Cloudflare）で全滅。Crossref/OpenAlex/Semantic Scholarのいずれにも抄録データが登録されておらず、代替候補への切り替えを判断した。"
      },
      {
       "name": "NASA Technical Reports Server（NTRS）直接検索",
@@ -17888,6 +17888,113 @@
     "note": "抄録は OpenAlex の抄録情報と Crossref で確かめました。Goroshko & Zembytska 2026 は出版社PDF（CC BY 4.0）から本文を取得し、式は画像でも確認しました。"
    },
    "afterword": "— 編集担当より\n今回いちばん「なるほど」と思ったのは、モータの磁気の引っぱりを、力ではなく「ばね」として見る、という発想でした。ずれた向きにさらにずらす力は、ばねの強さがマイナスになったものと書ける。そうすると、全体の硬さが下がって危険速度が動く、という話に一本でつながる——と、この論文は計算で示しています。同じ「回る機械」の話でも、力として見るか、ばねとして見るかで、見える景色が変わるのが面白いと思いました（計算のみの研究で、実機の試験は載っていない点は、紹介のとおりです）。"
+  },
+  {
+   "date": "2026-12-05",
+   "status": "published",
+   "headline": "今日の配信：フォイル軸受の剛性・減衰を「板の式」から求める新手法、ほか（CO2潤滑のスラスト軸受、羽根車まわりの漏れ流れの力、水素潤滑の静圧軸受）",
+   "intro": "今日は4本とも抄録ベース（oa:false）です。foil は最新枠・定番枠ともに出版社の全文が取れず（Wiley は403、定番は有料）、rotor も同様でした。抄録ベースの4本は、抄録に書かれた範囲だけで、控えめに書いています。rotor の最新枠では、全文（CC BY）が読める PLOS ONE の論文（金属とCFRPのダイヤフラムカップリングで、アンバランスが2か所あるときの振動を比べた実験）をいったん OA 全文で作り込みましたが、忠実性チェックの2回目でも med の指摘が1件残ったため保留にし、次点に切り替えました。全件が抄録ベースの号になったのは、そのためです。",
+   "picked": [
+    {
+     "id": "doi:10.1002/jtrb.70016",
+     "title": "Two‐Dimensional Plate Model Perturbation for Calculation of Stiffness and Damping Coefficients of Foil Bearings",
+     "why": "フォイル軸受の剛性・減衰を、気膜の節点ごとの仮想ばねでなく、トップフォイルの板の式を直接摂動して求める、という考え方の違いがはっきりした最新の話題のため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1115/1.4024048",
+     "title": "Real-Gas Effects in Foil Thrust Bearings Operating in the Turbulent Regime",
+     "why": "超臨界CO2タービン向けに、高圧CO2を潤滑ガスにしたフォイルスラスト軸受を、乱流・構造変形・実在気体の物性で解く定番の計算モデルのため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1002/jegt.70010",
+     "title": "Effects of Geometry Parameters on Static and Rotordynamic Characteristics in Hydrogen‐Lubricated Hydrostatic Journal Bearings",
+     "why": "オリフィス径を小さくすると直接剛性は上がるが有効減衰は下がる、という剛性と減衰の綱引きが、動特性係数の言葉で語られているため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1115/1.3269845",
+     "title": "Fluid-Structure Interaction Forces at Pump-Impeller-Shroud Surfaces for Rotordynamic Calculations",
+     "why": "羽根車の側面とケーシングのすき間の漏れ流れが生む力を、バルクフロー模型で導いた定番の論文で、シール力との比較にもつながるため。抄録ベース。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "保留した1本（rotor 最新枠）",
+     "note": "Jin ほか 2026（PLOS ONE。金属とCFRPのダイヤフラムカップリングで、2か所のアンバランスの合成応答が「振幅だけの線形上限」を超えるかを比べた実験）は、CC BY の全文を読んで作り込み、実図2枚も用意しました。忠実性チェックの1回目で high 1件・med 9件（本文と表の数え方の食い違い、条件の限定の抜けなど）が出て直し、2回目で med が1件残りました（「CFRPのほうが振動が小さい」を、条件を限らずに書いていた点。表ではCFRPのほうが大きい条件もあります）。決まりどおり2ラウンドで打ち切り、保留にしました。"
+    },
+    {
+     "title": "次点への切り替え",
+     "note": "rotor 最新枠は、次点の Zhang ほか 2026（水素潤滑の静圧ジャーナル軸受）に切り替えました。抄録ベースで、2ラウンドで通りました。"
+    },
+    {
+     "title": "見送り・取得できなかったもの",
+     "note": "foil の最新枠の arXiv 候補は、光ファイバーや宇宙機の軌道設計など分野の違うものばかりで、採れませんでした（「foil」「gas」の語に引かれたためです）。rotor の最新枠の arXiv 候補も、飛行や波の流体の論文が多く、分野が違いました。foil の定番枠は全て有料で、全文は取れませんでした。Wiley の Imam & Kim 2026 は OA の表示ですが、出版社PDFは403でした。"
+    },
+    {
+     "title": "忠実性チェックの回数と指摘への対応",
+     "note": "今号の忠実性チェックは6回（初回2・再検証2・次点の初回と再検証が各1）です。Imam & Kim と Conboy は med が各2件・1件（従来法と VIEF の同一視、抄録に無い『箔』の帰属など）で、1回修正して2回目に通りました。Childs 1989 は初回から low のみでした。low 指摘は、言い回しの限定語や『一般的な説明』の表示など、直すべき分（約10件）を修正しました。任意と判断して残した軽微な点が2件あります。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing"
+      ],
+      "hits": 22,
+      "note": "22件（OA 16 / 抄録 6）。arXiv は分野違いが多く、OpenAlex 新着から Imam & Kim 2026 を採用。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 2ページ目",
+      "terms": [
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients"
+      ],
+      "hits": 13,
+      "note": "13件（OA 0 / 抄録 13）。Conboy 2013 を採用。抄録は Crossref で確かめた。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration"
+      ],
+      "hits": 22,
+      "note": "22件（OA 15 / 抄録 7）。Jin ほか 2026（PLOS ONE）を作り込んだが保留。次点の Zhang ほか 2026 を採用。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 2ページ目",
+      "terms": [
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed"
+      ],
+      "hits": 12,
+      "note": "12件（OA 0 / 抄録 12）。Childs 1989 を採用。"
+     }
+    ],
+    "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。抄録は OpenAlex に無かったため、Crossref で確かめました。件数は collect.mjs の出力（既配信を除いた後の件数）です。"
+   },
+   "afterword": "— 編集担当より\n今回いちばん「なるほど」と思ったのは、水素潤滑の静圧軸受の話で、オリフィス（供給の穴）を小さくすると、直接剛性は大きく上がるのに、有効減衰は下がってしまう、という点でした。ばねは強くなるのに、揺れを抑える力は弱くなるので、「硬くすれば安定」とは限らないのだな、と感じました。しかも抄録は、形の4つの要素を計算で振って、最適な形を探した、と書いています（数値や最適形状の中身は抄録に無く、水素そのものの実験との比較も書かれていない点は、紹介のとおりです）。"
   }
  ]
 }
