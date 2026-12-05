@@ -17995,6 +17995,96 @@
     "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。抄録は OpenAlex に無かったため、Crossref で確かめました。件数は collect.mjs の出力（既配信を除いた後の件数）です。"
    },
    "afterword": "— 編集担当より\n今回いちばん「なるほど」と思ったのは、水素潤滑の静圧軸受の話で、オリフィス（供給の穴）を小さくすると、直接剛性は大きく上がるのに、有効減衰は下がってしまう、という点でした。ばねは強くなるのに、揺れを抑える力は弱くなるので、「硬くすれば安定」とは限らないのだな、と感じました。しかも抄録は、形の4つの要素を計算で振って、最適な形を探した、と書いています（数値や最適形状の中身は抄録に無く、水素そのものの実験との比較も書かれていない点は、紹介のとおりです）。"
+  },
+  {
+   "date": "2026-12-06",
+   "status": "skipped",
+   "headline": "今日はお休み：foil（フォイル軸受）で、忠実性チェックを通った論文が1本しか残らず、前号のままです",
+   "intro": "全文は今日も取れたものが少なく（Wiley の PAMM は PDF の代わりに HTML が返り、Elsevier・ASME は有料）、抄録で確かめられた論文を、抄録ベース（oa:false）で書きました。rotor は2本（最新枠：ER/MR流体を使う多葉ジャーナル軸受、定番枠：ホールパターンシールの非定常CFD）が忠実性チェックを通りました。foil は、定番枠のフォイル空気ジャーナル軸受の高温剛性（Howard ほか 2001）は通りましたが、最新枠の2本（PAMM のバンプフォイル軸受の過渡シミュレーション、超臨界CO2ガスフォイル軸受の熱流体解析）は、どちらも med の指摘が残って保留になりました。規則では、foil は2本そろわないと配信できず、副検証の上限（6体）にも達したため、今日は無理に出さず、前号のままにします。",
+   "picked": [],
+   "aside": [
+    {
+     "title": "保留した論文（foil 最新枠の2本）",
+     "note": "1本目は Schmidtchen ほか 2026（PAMM。バンプフォイル軸受の弾性箔構造の過渡シミュレーション）。1回目で med 1件（抄録に無い「箔どうしの接触」という決めつけ）が出て直しましたが、2回目で、直し漏れが1か所（easy の要約文）に残り、保留にしました。2本目は次点の Li ほか 2025（J. Eng. Gas Turbines Power。第3世代の超臨界CO2バンプ型ガスフォイルジャーナル軸受の熱流体解析）。med が2件ありました（抄録の計算条件の周囲圧力は1.0〜3.0 MPa で、CO2の臨界圧力（一般的な物性値で約7.4 MPa）より低いのに、「超臨界CO2で潤滑する」と書いたこと／研究の動機を、抄録に無いのに「抄録によると」と書いたこと）。副検証の上限に達していたため、直して再検証することができず、保留としました。"
+    },
+    {
+     "title": "忠実性チェックを通ったが出さなかった3本",
+     "note": "Howard ほか 2001（foil 定番枠。フォイル空気ジャーナル軸受の剛性は、25℃から538℃への温度上昇で全体として下がり、変化の大きさはおよそ2倍。抄録ベース）、Kumar ほか 2026（rotor 最新枠。ER/MR流体を使う円形・2葉・3葉ジャーナル軸受の計算。抄録ベース）、Yan ほか 2011（rotor 定番枠。ホールパターンシールの動特性係数を非定常CFDで求める。抄録ベース）は、med/high の指摘がありませんでした（low の指摘はありました）。ただ foil が1本しか通らず、今号は配信しないため、記録には載せていません。"
+    },
+    {
+     "title": "もう1本の保留（rotor 定番枠の次点）",
+     "note": "White & Chan 1992（ティルティングパッド軸受の亜同期の動特性）は、1回目で high 1件（予圧の定義の誤り）・med 1件、2回目で med 1件（「亜同期」を「回転と同じでない周波数」と書いた不正確な説明）が残り、保留にしました。rotor 定番枠は、次点の Yan ほか 2011 に切り替えて通っています。"
+    },
+    {
+     "title": "忠実性チェックの回数",
+     "note": "faithfulness-check は計6体（初回4体＋2回目の再検証1体＋次点2本の初回1体）で、上限に達しました。low の指摘は、通った3本に、言い回しや見出し語の揃え方などで少数あります（今号は公開しないので、修正は反映していません）。"
+    },
+    {
+     "title": "見送り・取得できなかったもの",
+     "note": "foil の最新枠の arXiv 候補は、宇宙機の軌道設計・光ファイバー・ペロブスカイトなど分野の違うものばかりで、採れませんでした（「foil」「gas」の語に引かれたためです）。rotor の最新枠の arXiv 候補も、水面波の1件だけで、分野が違いました。rotor の最新枠で採れる OA の PLOS ONE（Jin ほか 2026。金属とCFRPのダイヤフラムカップリングの実験）は、12月5日号の作り込みで保留になった論文のため、今日は見送りました。foil の定番枠は全て有料で、全文は取れませんでした。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing"
+      ],
+      "hits": 20,
+      "note": "20件（OA 15 / 抄録 5）。arXiv は分野違いが多く、OpenAlex 新着から PAMM と Li ほか 2025 を試した。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 3ページ目",
+      "terms": [
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing"
+      ],
+      "hits": 11,
+      "note": "11件（OA 0 / 抄録 11）。Howard ほか 2001 を採用。抄録は OpenAlex で確かめた。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients"
+      ],
+      "hits": 9,
+      "note": "9件（OA 4 / 抄録 5）。Kumar ほか 2026 を採用（忠実性チェックを通過）。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 3ページ目",
+      "terms": [
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability"
+      ],
+      "hits": 14,
+      "note": "14件（OA 1 / 抄録 13）。White & Chan 1992 は保留、次点の Yan ほか 2011 を採用（忠実性チェックを通過）。"
+     }
+    ],
+    "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。抄録は OpenAlex で確かめました（Crossref の抄録は一部で式中の数が欠落）。件数は collect.mjs の出力（既配信を除いた後の件数）です。"
+   },
+   "afterword": "— 編集担当より\n今日は出せませんでしたが、チェックの指摘で「なるほど」と思ったことがあります。論文の題に「超臨界CO2」とあっても、抄録の計算条件の周囲圧力（1.0〜3.0 MPa）は、CO2が超臨界になる圧力（約7.4 MPa）より低いのだそうです。題や略称の呼び名と、実際の計算条件は別のものとして読まないと、「超臨界のCO2で潤滑する」と書いてしまうと誤解を与える、という指摘でした。呼び名をそのまま事実として写さない、という大切さを感じました。"
   }
  ]
 }
