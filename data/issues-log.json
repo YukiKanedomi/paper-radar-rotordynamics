@@ -18085,6 +18085,113 @@
     "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。抄録は OpenAlex で確かめました（Crossref の抄録は一部で式中の数が欠落）。件数は collect.mjs の出力（既配信を除いた後の件数）です。"
    },
    "afterword": "— 編集担当より\n今日は出せませんでしたが、チェックの指摘で「なるほど」と思ったことがあります。論文の題に「超臨界CO2」とあっても、抄録の計算条件の周囲圧力（1.0〜3.0 MPa）は、CO2が超臨界になる圧力（約7.4 MPa）より低いのだそうです。題や略称の呼び名と、実際の計算条件は別のものとして読まないと、「超臨界のCO2で潤滑する」と書いてしまうと誤解を与える、という指摘でした。呼び名をそのまま事実として写さない、という大切さを感じました。"
+  },
+  {
+   "date": "2026-12-07",
+   "status": "published",
+   "headline": "今日の配信：バンプフォイルのフォイル構造を縮約して過渡解析へ、液体水素ポンプのシュラウドシール、ほか（フォイル軸受の有限要素モデルの比較、油膜ホワールとオイルホイップの非線形計算）",
+   "intro": "今日は4本とも抄録ベース（oa:false）です。foil の最新枠の PAMM（Schmidtchen ほか）は Wiley のPDFが403で取れず、定番枠の San Andrés & Kim は有料でした。rotor も、最新枠は有料、定番枠も有料です。抄録は、OpenAlex に無いものを、第三者のミラーや出版社のメタデータで確かめました（出版社ページそのものの抄録とは照合できていません）。rotor では、最初に選んだ2本（金属とCFRPのダイヤフラムカップリングの実験をした Jin ほか 2026〈CC BY の全文を作り込み済み〉と、ターボチャージャの「全不安定」を扱った Schweizer 2009）が、忠実性チェックの2回目で med の指摘が1件ずつ残ったため保留にし、次点に切り替えました。4本とも抄録の範囲だけで、控えめに書いています。",
+   "picked": [
+    {
+     "id": "doi:10.1002/pamm.70274",
+     "title": "Transient Simulation of Elastic Foil Structures in Bump‐foil Bearings",
+     "why": "バンプフォイル軸受の過渡解析で、フォイル構造（シェル要素のFE＋接触）をモデル縮約して取り込む、という計算の組み立ての話題のため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1016/j.triboint.2008.05.003",
+     "title": "Analysis of gas foil bearings integrating FE top foil models",
+     "why": "バンプだけを等価剛性とする簡易モデルと、トップフォイルまで有限要素で解くモデルとの違い（1次元梁と2次元シェル）を、1つの軸受で並べた定番のため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1002/jegt.70006",
+     "title": "A Comparison of Static and Rotordynamic Characteristics for Three Types of Impeller Front Shroud Seals in a Liquid Hydrogen Turbopump",
+     "why": "液体水素ターボポンプのシュラウドシールで、漏れ量と有効減衰・交差剛性を同じ寸法で比べた最新の計算のため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1016/j.jsv.2008.02.047",
+     "title": "Whirl and whip instabilities in rotor-bearing system considering a nonlinear force model",
+     "why": "油膜ホワールとオイルホイップを、立ち上げ・立ち下げの非線形計算で扱い、実機と試験台に照らす、というロータダイナミクスの定番のため。抄録ベース。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "保留した2本（rotor）",
+     "note": "Jin ほか 2026（PLOS ONE）は、CC BY の全文を読んで作り込みました。忠実性チェックの1回目で med が4件（金属の「4/48」の分母の書き方、「10通り中8通り」が論文の表12の数え方と合わないこと、標準偏差の数が論文の中で一致しないこと、位相角の条件の説明の抜け）出て直しましたが、2回目に、結論の節だけ「論文は10通り中8通りと述べる」の但し書きが残っていて、med が1件残りました。Schweizer 2009 は、1回目に抄録の限定語（「通常は」「しばしば」）の抜けが med で2件、2回目に、「全不安定」を「この論文が名づけた」と書いた点（抄録は「この論文ではこう呼ぶ」としか言っていません）が med で1件残りました。決まりどおり2ラウンドで打ち切り、保留にしました。"
+    },
+    {
+     "title": "次点への切り替え",
+     "note": "rotor の最新枠は Li ほか 2026（液体水素ターボポンプのシュラウドシール）、定番枠は de Castro ほか 2008（ホワールとホイップ）に切り替えました。どちらも抄録ベースです。Li ほかは1回目に low のみ（8件を修正）、de Castro ほかは1回目に med が1件（抄録に無い手法名の用語を載せていた）出て直し、2回目に通りました。"
+    },
+    {
+     "title": "見送り・取得できなかったもの",
+     "note": "foil の最新枠の arXiv 候補は、光や半導体、電池の論文ばかりで、分野が違いました（「foil」「gas」の語に引かれたためです）。rotor の最新枠の arXiv 候補も波の流体の論文で、分野が違いました。定番枠の Elsevier の3本（San Andrés & Kim、Schweizer、de Castro ほか）は出版社の抄録が取れず、第三者のミラーの抄録を使いました。Le ほか 2026（扇形ラビリンスシール）は抄録が取れず、見送りました。"
+    },
+    {
+     "title": "忠実性チェックの回数と指摘への対応",
+     "note": "今号の忠実性チェックは6回です（初回3・再検証1・次点の初回1・次点の再検証1）。low 指摘は、限定語の補強や「一般的な説明」の表示、用語と見出しのそろえなど、直すべき分（pamm 5件・sak 3件・Li 7件など）を修正して公開しました。任意と判断して残した軽微な点があります（sch の用語の表記は、既存の用語集との統一のため維持）。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing"
+      ],
+      "hits": 21,
+      "note": "21件（OA 15 / 抄録 6）。arXiv は分野違いが多く、OpenAlex 新着から Schmidtchen ほか 2026（PAMM）を採用。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing"
+      ],
+      "hits": 3,
+      "note": "3件（OA 0 / 抄録 3）。San Andrés & Kim を採用。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed"
+      ],
+      "hits": 9,
+      "note": "9件（OA 4 / 抄録 5）。Jin ほか 2026（PLOS ONE）を作り込んだが保留。次点の Li ほか 2026 を採用。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration"
+      ],
+      "hits": 7,
+      "note": "7件（OA 0 / 抄録 7）。Schweizer 2009 を作り込んだが保留。次点の de Castro ほか 2008 を採用。"
+     }
+    ],
+    "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。抄録は、OpenAlex に無いものを第三者のミラーで確かめ、出版社ページそのものとは照合できていません。件数は collect.mjs の出力（既配信を除いた後の件数）です。"
+   },
+   "afterword": "— 編集担当より\n今回いちばん「なるほど」と思ったのは、液体水素ポンプのシールの話です。抄録によると、穴を並べた型（SHPS）が、漏れがいちばん少なく（段付きラビリンスより8.5〜10.0%減）、有効減衰もいちばん大きかった、とあります。漏れを減らす工夫と、揺れを抑える工夫が同じ形で両立するのか、と意外でした。理由として、固定側の形のせいで空洞の中の旋回流が弱くなり、交差剛性が低くなる、と書かれていて、「流れの回り方」がロータの安定に直結するのだな、と感じました。ただ、これは計算の結果で、抄録は実験との比較には触れていません。"
   }
  ]
 }
