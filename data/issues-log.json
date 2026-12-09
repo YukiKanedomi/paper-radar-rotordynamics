@@ -18282,6 +18282,96 @@
     "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。件数は collect.mjs の出力（既配信を除いた後の件数）です。抄録は、OpenAlex（一部は Crossref）で読み、出版社ページそのものとは照合できていません。"
    },
    "afterword": "— 編集担当より\n今日はお休みです。気づきを一つ挙げると、保留になった理由が、どれも「間違い」ではなく、「論文が言っている範囲より少し広く書いてしまった」ことでした。たとえば、増加率を「どの組み合わせの値か」まで書き分けていなかったり、「9.7 g の条件で」という限定が一か所だけ抜けていたり。数字は合っていても、条件を一つ落とすと別の主張になる、という点を、毎回のチェックから教わっています。"
+  },
+  {
+   "date": "2026-12-10",
+   "status": "skipped",
+   "headline": "今日はお休み：foil（フォイルガス軸受）で、忠実性チェックを通った論文が1本も残らず、前号のままです",
+   "intro": "今日は、4本とも抄録ベース（oa:false）で作りました。foil は、最新枠の Li ほか 2025（超臨界CO2 のバンプ型ガスフォイルジャーナル軸受の熱流体力学解析）と、定番枠の San Andrés 2006（外部加圧を併用するフレクシャピボット・ティルティングパッド気体軸受）を選び、rotor は、最新枠の Kumar ほか 2026（ER/MR 流体のマルチローブ軸受）と、定番枠の Li・Li・Yan 2013（環状ガスシールの動特性係数を過渡RANSで求める方法）を選びました。忠実性チェックの2回目で、rotor の Kumar ほかは通りましたが、Li・Li・Yan に med の指摘が2件残りました。foil は、2本とも med が1件ずつ残りました。規則では、各トピックの2本がそろわないと配信できず、忠実性チェックの上限（6体）にも達して次点を試せなかったため、今日は無理に出さず、前号のままにします。",
+   "picked": [],
+   "aside": [
+    {
+     "title": "保留した論文（foil の2本）",
+     "note": "Li ほか 2025 は、1回目に med が3件（hook と problem 欄で、「熱変形・遠心変形が最小膜厚の69.3%」を、第三世代の S-CO2 バンプ型軸受を高圧・高温で動かした著者の計算結果ではなく、一般的な前提のように書いていた点）出て直しました。2回目に、用語集の「遠心変形」の説明に、同じ限定語の抜けが1件残りました。San Andrés 2006 は、1回目に med が5件（「概して」の抜け、hook の主語が広すぎたこと、tldr で比べる相手を落としたこと、用語の応用先の読み違い、掲載月の書き方）出て直しました。2回目に、画面に出る被引用の注記で、「数は載せない」と書きながら具体的な数を載せていた矛盾が1件残りました。どちらも、決まりどおり2ラウンドで打ち切り、保留にしました。"
+    },
+    {
+     "title": "保留した論文（rotor 定番枠）",
+     "note": "Li・Li・Yan 2013 は、1回目に med が6件出て直しましたが、2回目に med が2件残りました。1件は、原題の \"Annual\" について「抄録もこの綴り」と書いたことで、実際は、題名だけが \"Annual\" で抄録本文は \"annular\" でした。もう1件は、easy の tldr に、実験との一致が著者の主張だという但し書きが抜けていたことです。"
+    },
+    {
+     "title": "通ったが出さなかった1本",
+     "note": "Kumar ほか 2026（rotor 最新枠）は、2回目に low の指摘3件のみで通りました。ただ foil が1本も通らず、今号は配信しないため、記録には載せていません。昨日（12-09）は同じ論文が2回目に med が1件残って保留でした。今日は、増加率の基準の書き方や図の中の「通常」の語などを直し、通りました。"
+    },
+    {
+     "title": "忠実性チェックの回数",
+     "note": "faithfulness-check は計6体で、上限に達しました（初回4体＋再検証2体〈2本ずつ〉）。foil は、次点を試せませんでした。"
+    },
+    {
+     "title": "見送り・取得できなかったもの",
+     "note": "foil の最新枠の arXiv 候補は、流体、制御、通信、薄膜の論文ばかりで、分野が違いました（「foil」「gas」の語に引かれたためです）。rotor の最新枠の arXiv 候補も、波の流体の論文で、分野が違いました。foil の定番枠は、既配信を除くと候補が2件しか残りませんでした。Elsevier の論文（Wang ほか 2026、Kim & San Andrés 2007、Schweizer 2009）は、OpenAlex、Crossref、Semantic Scholar のどれにも抄録が無く、見送りました。Kumar ほか 2026 は CC BY の公開ですが、出版社のページが自動取得で403となり、全文を読めなかったため、抄録ベースにしました。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing"
+      ],
+      "hits": 21,
+      "note": "21件（OA 14 / 抄録 7）。arXiv は分野違いが多く、OpenAlex 新着から Li ほか 2025（保留）を試した。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing"
+      ],
+      "hits": 2,
+      "note": "2件（OA 0 / 抄録 2）。San Andrés 2006（保留）を試した。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients"
+      ],
+      "hits": 6,
+      "note": "6件（OA 3 / 抄録 3）。Kumar ほか 2026（通過）を試した。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability"
+      ],
+      "hits": 8,
+      "note": "8件（OA 1 / 抄録 7）。Li・Li・Yan 2013（保留）を試した。"
+     }
+    ],
+    "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。件数は collect.mjs の出力（既配信を除いた後の件数）です。抄録は、OpenAlex で読み、出版社ページそのものとは照合できていません。"
+   },
+   "afterword": "— 編集担当より\n今日はお休みです。気づきを一つ挙げると、直したあとの直しで、新しい食い違いが出ることがある、という点でした。たとえば「数は載せない」と書いたまま、同じ文に具体的な数を残していたり、\"Annual\" の綴りを「抄録もこの綴り」と書いたら、実際は題名だけだったり。論文を読むのと同じくらい、自分の書き足しを読み直すことが大事なのだと、毎回のチェックから教わっています。"
   }
  ]
 }
