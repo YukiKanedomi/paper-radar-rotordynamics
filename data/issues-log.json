@@ -18372,6 +18372,92 @@
     "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。件数は collect.mjs の出力（既配信を除いた後の件数）です。抄録は、OpenAlex で読み、出版社ページそのものとは照合できていません。"
    },
    "afterword": "— 編集担当より\n今日はお休みです。気づきを一つ挙げると、直したあとの直しで、新しい食い違いが出ることがある、という点でした。たとえば「数は載せない」と書いたまま、同じ文に具体的な数を残していたり、\"Annual\" の綴りを「抄録もこの綴り」と書いたら、実際は題名だけだったり。論文を読むのと同じくらい、自分の書き足しを読み直すことが大事なのだと、毎回のチェックから教わっています。"
+  },
+  {
+   "date": "2026-12-11",
+   "status": "skipped",
+   "headline": "今日はお休み：rotor（ロータダイナミクス）で、忠実性チェックを通った論文が1本だけで、前号のままです",
+   "intro": "今日は、4本とも抄録ベース（oa:false）で作りました。OpenAlex では OA と表示された候補（Jung ほか 2026、Vetter ほか 2026）も、全文は確認しておらず、抄録だけで書いています。foil と rotor の最新枠の arXiv 候補は、分野違いの論文ばかりでした。そこで foil の最新枠は、rotor の最新枠の検索で見つかった Jung ほか（フォイル軸受の熱流体モデル）を採り、foil の定番枠は、抄録の取れた Balducchi ほか 2015 を採りました。忠実性チェックの結果、Jung ほか・Balducchi ほか・Nielsen ほかの3本は通りましたが、rotor の最新枠の Vetter ほか 2026 に med の指摘が残りました。チェックの回数に上限（6回）があり、次点を試せないため、2本が揃わない rotor を含む今号は配信しないことにしました。",
+   "picked": [],
+   "aside": [
+    {
+     "title": "保留した論文（rotor 最新枠）",
+     "note": "Vetter ほか 2026（ティルティングパッド軸受のパッドフラッター）は、1回目に med が2件（hook の「測定と合わせた」が抄録より強い、本文で使わない用語を載せていた）出て直し、2回目に別の med が3件残りました。1つ目は、発行年の書き方（オンライン初出は2026年12月、巻号は2027年1月）、2つ目は、抄録が「120 mm」とだけ書く軸受を「直径 120 mm」と書いたこと、3つ目は、時間刻み法と固有値解析を「動き」「安定性」に1対1で割り当てたことです。どれも書き方を抄録に合わせれば直る点ですが、2ラウンドで打ち切る決まりのため保留にしました。"
+    },
+    {
+     "title": "通ったが出さなかった3本",
+     "note": "Jung ほか 2026（foil 最新枠）は、1回目に med が2件（概念図が計算の順序を決めて描いていた、easy の「入手性」を「使いやすさ」と訳していた）、2回目に low のみで通りました。Balducchi ほか 2015（foil 定番枠）は、1回目に med が3件（被引用が OpenAlex 63件・Crossref 24件とずれていたのに件数を出していた、用語の定義が抄録を超えていた）、2回目に low のみで通りました。Nielsen ほか 2012（rotor 定番枠）は、1回目に low のみで通りました。rotor が1本だけになり、配信の規則（各トピック2件）を満たさないため、今号は出していません。"
+    },
+    {
+     "title": "忠実性チェックの回数",
+     "note": "faithfulness-check は計6体で、上限に達しました（初回4体＋再検証2体）。rotor は、次点を試せませんでした。"
+    },
+    {
+     "title": "見送り・取得できなかったもの",
+     "note": "foil・rotor の最新枠の arXiv 候補は、光学・医療・衝撃波・波の流体など分野違いのものでした。San Andrés & Kim 2008（foil 定番枠）は OpenAlex に抄録が無く、見送りました。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients"
+      ],
+      "hits": 19,
+      "note": "19件（OA 15 / 抄録 4）。arXiv は分野違いばかりでした。フォイル軸受の論文は、rotor 側の最新枠で見つかった Jung ほか 2026 を採用。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 2ページ目",
+      "terms": [
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing"
+      ],
+      "hits": 13,
+      "note": "13件（OA 0 / 抄録 13）。Balducchi ほか 2015（rotor 側の定番枠の一覧にあった）を採用。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed"
+      ],
+      "hits": 8,
+      "note": "8件（OA 5 / 抄録 3）。Vetter ほか 2026 を採用。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 2ページ目",
+      "terms": [
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration"
+      ],
+      "hits": 8,
+      "note": "8件（OA 1 / 抄録 7）。Nielsen ほか 2012 を採用。"
+     }
+    ],
+    "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。件数は collect.mjs の出力（既配信を除いた後の件数）です。抄録は OpenAlex の抄録データで確かめ、出版社ページそのものとは照合していません。"
+   },
+   "afterword": "— 編集担当より\n今日はお休みです。気づきを一つ挙げると、保留になった Vetter ほかの指摘が、「直径」「1対1の割り当て」「発行年」のように、間違いというより、抄録が言っていないことを一歩だけ足した書き方だったことです。抄録には「120 mm のティルティングパッド軸受」とあるだけで、それを「直径」と書くのは当たり前に思えましたが、確かめていない言葉を足さない、という決まりの意味が分かった気がします。"
   }
  ]
 }
