@@ -18458,6 +18458,96 @@
     "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。件数は collect.mjs の出力（既配信を除いた後の件数）です。抄録は OpenAlex の抄録データで確かめ、出版社ページそのものとは照合していません。"
    },
    "afterword": "— 編集担当より\n今日はお休みです。気づきを一つ挙げると、保留になった Vetter ほかの指摘が、「直径」「1対1の割り当て」「発行年」のように、間違いというより、抄録が言っていないことを一歩だけ足した書き方だったことです。抄録には「120 mm のティルティングパッド軸受」とあるだけで、それを「直径」と書くのは当たり前に思えましたが、確かめていない言葉を足さない、という決まりの意味が分かった気がします。"
+  },
+  {
+   "date": "2026-12-12",
+   "status": "skipped",
+   "headline": "今日はお休み：foil（フォイルガス軸受）で、忠実性チェックを通ったのが1本だけで、前号のままです",
+   "intro": "今日は、4本とも抄録ベース（oa:false）で作り込み、うち1本（Peletan ほか 2013）だけ、HAL の著者受理原稿の全文を読んで作りました。Jung ほか 2026 と Masuda & Inoue 2026 は、CC BY / CC BY-NC の公開ですが、出版社（Wiley）のページが自動取得で403になり、全文は読めず、抄録（Crossref の抄録）だけで書いています。忠実性チェックの結果、foil の最新枠の Jung ほか（フォイルガス軸受の熱流体モデル）、rotor の最新枠の Masuda & Inoue（給油不足のティルティングパッド軸受）、rotor の定番枠の Peletan ほか（ロータの周期解の安定性の計算法の比較）は通りました。しかし foil の定番枠は、最初に選んだ Wilkes ほか 2018 に、2回目にも med が1件残って保留になり、次点の Walton ほか 2008 も1回目に med が3件出ました。チェックの回数の上限（6体）に達して再確認ができないため、foil が1本だけの今号は、無理に出さず、前号のままにします。",
+   "picked": [],
+   "aside": [
+    {
+     "title": "保留した論文（foil 定番枠）：Wilkes ほか 2018",
+     "note": "ターボエキスパンダ・コンプレッサ向け高剛性フォイル軸受の剛性・減衰係数の試験（抄録ベース）。1回目に high が1件（著者が7名のところ5名で、表記も違っていた）と med が2件（熱性能を「試験台で測った」と読める書き方、抄録は bearing clearance と書くのに用語を「半径すきま」にしていた）出て直しました。2回目に、用語「ガスフォイル軸受」の説明の med が1件残りました。同じ説明の誤り（「箔の弾性で気膜をつくる」と書くと、原因と結果が逆に読める）を、同じ日の Jung ほかでは直せていたのに、こちらの欄の直し漏れでした。決まりどおり2ラウンドで打ち切り、保留にしました。"
+    },
+    {
+     "title": "保留した論文（foil 定番枠の次点）：Walton, Heshmat & Tomaszewski 2008",
+     "note": "小型ターボチャージャ／ターボジェット大の模擬ロータをフォイル軸受で支えた試験（抄録ベース）。1回目に med が3件（試験の目的を抄録に無いのに言い切っていた、抄録に無い「ガス」を用語の見出しに足していた、被引用順から採った経緯の裏取りができない）出ました。直す前にチェックの回数の上限に達し、再確認ができないため、保留にしました。"
+    },
+    {
+     "title": "通ったが出さなかった3本",
+     "note": "Jung ほか 2026（foil 最新枠）は、1回目に med が3件（用語の説明で「箔の弾性で気膜をつくる」と因果が逆に読めたこと、概念図の入れ子が「更新は外側ループだけ」と読めたこと、検証が「限られる」と言い切ったこと）出て直し、2回目に指摘なしで通りました。Masuda & Inoue 2026（rotor 最新枠）は、1回目に med が3件（対象が直接潤滑の TPJB だと読める書き方、図の「SSVハッシュ」が抄録の「サブシンクロナス振動」より具体的だったこと、TEHD の中身を抄録の帰属に混ぜたこと）出て直し、2回目は low 1件（図の言い回し）のみで、直しました。Peletan ほか 2013（rotor 定番枠）は、1回目に med が4件（引用数を載せないと書きながら数を載せていたこと、Newmark 法の安定性の理由を原文より一般化したこと、先行研究の話を本論文の実装のように書いたこと、k-pass を「試験していない」と書いたこと）出て直し、2回目は low 2件（結論の限定語、フィルタの記述の範囲）のみで、直しました。foil が1本しか通らず、各トピック2件の規則を満たさないため、今号は出していません。low の指摘は、すべて修正済みです。"
+    },
+    {
+     "title": "忠実性チェックの回数",
+     "note": "faithfulness-check は計6体で、上限に達しました（初回4体＋再検証1体〈4本まとめて〉＋次点の初回1体）。foil の次点は、1本しか試せませんでした。"
+    },
+    {
+     "title": "見送り・取得できなかったもの",
+     "note": "foil・rotor の最新枠の arXiv 候補は、軌道力学、流体、制御、強化学習など分野違いのものばかりでした（「foil」「rotor」「gas」の語に引かれたためです）。定番枠の Elsevier の論文（Park ほか 2007、Muszyńska 1988、San Andrés & Kim 2008 など）は、OpenAlex、Crossref、Semantic Scholar のどれにも抄録が無く、見送りました。Radil ほか 2007（Thermal Management Techniques，NASA の OA）は、既配信の ntrs:20060052399 と同じ論文なので、重複として除きました。Peletan ほか 2013 は、被引用数が OpenAlex と Semantic Scholar で大きく食い違うため、数を載せない扱いにしています。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing"
+      ],
+      "hits": 20,
+      "note": "20件（OA 15 / 抄録 5）。arXiv 14件は分野違いばかりでした。OpenAlex 新着から Jung ほか 2026 を採用。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 3ページ目",
+      "terms": [
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients"
+      ],
+      "hits": 13,
+      "note": "13件（OA 1 / 抄録 12）。Wilkes ほか 2018 を採用（保留）、次点に Walton ほか 2008（保留）。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability"
+      ],
+      "hits": 21,
+      "note": "21件（OA 15 / 抄録 6）。arXiv 11件は分野違いばかりでした。OpenAlex 新着から Masuda & Inoue 2026 を採用。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 3ページ目",
+      "terms": [
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients"
+      ],
+      "hits": 8,
+      "note": "8件（OA 1 / 抄録 7）。Peletan ほか 2013 を採用。"
+     }
+    ],
+    "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。件数は collect.mjs の出力（既配信を除いた後の件数）です。抄録は Crossref（書誌・抄録）で確かめ、出版社ページそのものとは照合していません。"
+   },
+   "afterword": "— 編集担当より\n今日はお休みです。気づきを一つ挙げると、フォイル軸受の説明で「箔の弾性で空気の膜をつくる」と書くと、原因と結果が逆に読めてしまう、という指摘でした。空気の膜は軸が回ることでできて、箔はそれを弾力で受け止める支え役。言われてみれば当たり前なのに、一行の説明にまとめようとすると、つい「箔が膜をつくる」と書いてしまうのですね。しかも、直した論文の隣で、同じ説明が直らずに残っていたのが、今日の保留の理由でした。同じ言葉は、すべての欄で一度に直す、というのが今日の学びです。"
   }
  ]
 }
