@@ -18548,6 +18548,105 @@
     "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。件数は collect.mjs の出力（既配信を除いた後の件数）です。抄録は Crossref（書誌・抄録）で確かめ、出版社ページそのものとは照合していません。"
    },
    "afterword": "— 編集担当より\n今日はお休みです。気づきを一つ挙げると、フォイル軸受の説明で「箔の弾性で空気の膜をつくる」と書くと、原因と結果が逆に読めてしまう、という指摘でした。空気の膜は軸が回ることでできて、箔はそれを弾力で受け止める支え役。言われてみれば当たり前なのに、一行の説明にまとめようとすると、つい「箔が膜をつくる」と書いてしまうのですね。しかも、直した論文の隣で、同じ説明が直らずに残っていたのが、今日の保留の理由でした。同じ言葉は、すべての欄で一度に直す、というのが今日の学びです。"
+  },
+  {
+   "date": "2026-12-13",
+   "status": "published",
+   "headline": "今日の配信：高地向け油なしターボチャージャのフォイル軸受の熱モデル、傾いたパッドの空気フォイルスラスト軸受、飢餓潤滑のティルティングパッド軸受、シールの周波数依存係数を求める手法",
+   "intro": "今日は4本とも抄録ベース（oa:false）です。foil の最新枠の Jung ほか（Wiley、CC BY 4.0 と表示）は、出版社ページが自動アクセスを断る表示（403）で全文を取れず、抄録だけで書きました。rotor の最新枠 Masuda & Inoue（Wiley）も同じです。定番枠の Park ほか（Elsevier）は出版社の抄録が機械的に取れず、大学リポジトリに載っていた抄録を使いました。rotor の定番枠 Li ほか（ASME）は、Crossref の抄録を使いました。忠実性チェックは1回目に med が3件（hook の言い回し2件と、「細かな振動」という抄録に無い性格づけ）と high が1件（ライセンス表記の誤り）出て、直して2回目に通りました。4本とも抄録の範囲だけで、控えめに書いています。",
+   "picked": [
+    {
+     "id": "doi:10.1002/jegt.70134",
+     "title": "Thermohydrodynamic Modeling and Parametric Analysis of a Radial Foil Gas Bearing System for Oil‐Free Turbochargers Operating at a High Altitude",
+     "why": "フォイルガス軸受の気膜の温度まで含めたモデルで、気体の密度・動粘度などが性能を決める、という物理を扱う最新の計算のため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1016/j.triboint.2007.08.001",
+     "title": "Theoretical considerations of static and dynamic characteristics of air foil thrust bearing with tilt and slip flow",
+     "why": "傾斜面と平面のスラストパッドで、バンプの剛性・減衰、稀薄気体係数、パッドの傾きまで一つの流れで計算した定番のため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1002/jegt.70150",
+     "title": "Nonlinear Transient Thermoelastohydrodynamic Analysis of Tilting Pad Journal Bearings Under Starved Lubrication",
+     "why": "油供給を絞る運転で起きる飢餓潤滑と、広帯域のサブシンクロナス振動を、熱まで含めて計算し、既発表の実験と比べた最新の計算のため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1115/1.4023143",
+     "title": "Multiple Frequencies Elliptical Whirling Orbit Model and Transient RANS Solution Approach to Rotordynamic Coefficients of Annual Gas Seals Prediction",
+     "why": "シール力（周波数ごとのロータダイナミック係数）を、多周波数の旋回加振と非定常RANSで求める手法で、3種のシールで実験と比べた定番のため。抄録ベース。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "保留したもの",
+     "note": "保留はありません。忠実性チェックは1体で、4本をまとめて見てもらい（初回）、直してから同じ検査役に再確認してもらいました（計2回、上限の6体より少ない）。1回目は、med が3件（hook で「温度・荷重・回転数の効き方を調べた」と書いたが、抄録のパラメータ解析の対象は気体の密度・動粘度・径・熱伝導率だった／「細かな振動」が抄録に無い性格づけ／hook の「一度に」が抄録に無い）、high が1件（Masuda & Inoue の原文リンクに「CC BY 4.0」と書いたが、Crossref の表示は CC BY-NC 4.0 だった）でした。直したあと、同じ置換で Jung ほかのライセンス表記（こちらは CC BY 4.0 が正しい）まで書き換えてしまい、2回目で high として指摘されました。元に戻しました（この復元だけの再確認はしていません。確かめ済みの元の文言に戻しただけです）。low の指摘は10件ほどあり、言い回し・用語名・略称・著者の綴りなどを直しました。"
+    },
+    {
+     "title": "見送り・取得できなかったもの",
+     "note": "foil の最新枠の arXiv 候補は、分野が違うもの（イオンの分配、軌道ランデブー、気流の路など）ばかりでした。rotor の最新枠の arXiv 候補も、波・流れ・群れの飛行などで分野が違いました。foil の定番枠は2件しか無く、どちらも Elsevier で、Park ほか 2008 を採用しました（もう1件はコーティングの論文で、軸受の物理が主役ではないため見送り）。Elsevier の最新枠（Le ほか 2026 の扇形ラビリンスシールなど）は抄録が取れず、見送りました。Park ほか 2008 の被引用数は、概数として掲載していません。Li ほか 2013 は、OpenAlex（88）と Semantic Scholar（66）で差があるため、掲載していません。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing"
+      ],
+      "hits": 18,
+      "note": "18件（OA 15 / 抄録 3）。arXiv は分野違いばかりで、OpenAlex 新着から Jung ほか 2026（Wiley）を採用。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing"
+      ],
+      "hits": 2,
+      "note": "2件（OA 0 / 抄録 2）。Park ほか 2008 を採用。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration"
+      ],
+      "hits": 19,
+      "note": "19件（OA 14 / 抄録 5）。arXiv は分野違いばかりで、OpenAlex 新着から Masuda & Inoue 2026 を採用。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed"
+      ],
+      "hits": 9,
+      "note": "9件（OA 1 / 抄録 8）。Li ほか 2013 を採用。先頭には分野違いの統計・電力系の論文も混じっていました。"
+     }
+    ],
+    "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。件数は collect.mjs の出力（既配信を除いた後の件数）です。抄録は、Crossref（Jung ほか・Masuda & Inoue・Li ほか）と、大学リポジトリの掲載（Park ほか）で確かめ、出版社ページそのものとは照合できていません。"
+   },
+   "afterword": "— 編集担当より\n今回「なるほど」と思ったのは、油の供給を絞る運転の話です。油を減らすと軸受の損失は下がって、油の供給装置も小さくできる。いいことずくめに見えますが、抄録によると、そのぶん金属の温度が上がり、回転数より低い周波数の広い帯域の振動（SSVハッシュ）も出てくるそうです。得と損が同じ操作の裏表になっているので、損失・温度・振動を同じモデルで一緒に見られるようにした、というのがこの論文のねらいなのだな、と読みました。ただ、抄録が述べているのは「主な傾向を再現できた」までで、数字がどこまで合うのかは書かれていません。"
   }
  ]
 }
