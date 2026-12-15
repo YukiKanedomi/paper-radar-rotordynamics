@@ -18865,6 +18865,134 @@
     "note": "候補は scripts/collect.mjs の日替わり検索語（上記）で取得しました。件数は collect.mjs の出力（既配信を除いた後の件数）です。候補データには抄録が入っていなかったため、抄録は OpenAlex・Crossref で確かめ、書誌は Crossref・OpenAlex と照合しました。出版社ページそのものとは照合できていません。"
    },
    "afterword": "— 編集担当より\n今回「なるほど」と思ったのは、バンプ箔の摩擦の話です。フォイル軸受の振動を抑えているのは箔どうしのこすれ（クーロン摩擦）だと聞いていたので、摩擦は大きいほど効くのだろうと思っていました。でも Lee ほかの抄録は、共振での振幅を最小にする摩擦係数やバンプ箔の枚数に「最適値がある」と述べています。理由までは抄録に書かれていないので、なぜそうなるのかは、原文を読まないと分かりません。ただ、「多ければ多いほどよい」とは限らない、という見方を持てたのが今回の収穫でした。"
+  },
+  {
+   "date": "2026-12-16",
+   "status": "published",
+   "headline": "S-CO₂ 用フォイル軸受の熱変形と静特性・ヘリウム圧縮機のフォイル軸受の置き換え事例・ウインドミリング応答のベイズ更新・磁場で減衰を変える MR ダンパ",
+   "intro": "今号の4本のうち、全文を読んで書いたのは rotor の最新枠の Qi ほか 2026（MDPI の CC BY 論文）だけです。残りの3本は抄録ベースです。foil の最新枠は、arXiv の候補が分野違い（大気境界層、電力市場、分子シミュレーションなど）ばかりだったので、OpenAlex の直接検索で新着を探し、超臨界CO₂（S-CO₂）用の第3世代バンプ型ガスフォイルジャーナル軸受を計算で調べた Li ほか 2025 を採りました（Elsevier 系の新着は抄録を取れなかったため）。foil の定番枠は、collect.mjs の候補が2005年のコーティング論文1件だけで、そちらは今回は採用候補に入れず（抄録は確認していません）、OpenAlex の被引用順の直接検索から、ヘリウムターボ圧縮機でテープ型軸受をバンプ型に置き換えた Chen 2001 を選びました。ただし、その全文 PDF は画像だけで文字を取り出せなかったので、抄録ベースです。rotor の最新枠は、ファン翼を失ったあとのウインドミリングを扱う Qi ほか 2026 で、MDPI の全文を読めました。rotor の定番枠は、MR 流体を使ったロータ用ダンパの Forte ほか 2004 です。OA 表示ですが、出版社と大学リポジトリの全文が取得できず、抄録ベースにしました。",
+   "picked": [
+    {
+     "id": "doi:10.1115/1.4069480",
+     "title": "高圧・高温下における、第3世代の超臨界二酸化炭素ガスフォイルジャーナル軸受の静特性の熱流体力学解析（Li ほか 2025）",
+     "why": "フォイル軸受の熱の問題を、熱変形・遠心変形まで入れた計算で扱い、検索語「bump foil bearing」「gas foil bearing」に合う最新の成果だったため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.21423/r1p06r",
+     "title": "フォイル軸受のヘリウムターボ圧縮機への適用（Chen 2001）",
+     "why": "テープ型からバンプ型への置き換えという、応用の実例を扱う定番で、検索語「oil-free turbomachinery bearing」に合うため。被引用は約30（OpenAlex 31・Semantic Scholar 32）。抄録ベース。"
+    },
+    {
+     "id": "doi:10.3390/machines14121485",
+     "title": "ターボファンエンジンのウインドミリング応答予測のための、簡略ロータダイナミクスモデルのベイズ更新（Qi ほか 2026）",
+     "why": "危険速度だけでなくモード族の特性まで合わせたとき、共振応答がどうなるかを扱い、検索語「rotordynamics」「critical speed」に合う最新の論文だったため。全文ベース（CC BY）。"
+    },
+    {
+     "id": "doi:10.1155/s1023621x04000181",
+     "title": "ロータ用途の磁気粘性流体ダンパ（Forte ほか 2004）",
+     "why": "磁場で減衰を連続的に変えるスクイーズフィルムダンパという、回転数ごとの減衰の考え方を扱う定番で、検索語「unbalance response」の周辺に合うため。被引用は約110（OpenAlex 110・Semantic Scholar 107）。抄録ベース。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "抄録を取れなかった候補を見送り",
+     "note": "Elsevier 系の候補（セクター型ラビリンスシールの Le ほか 2026、玉軸受ロータの不つりあい応答の Tiwari ほか 2000、多層スラストガスフォイル軸受の Wang ほか 2026、機械学習でバンプ型フォイル軸受を解析した Zhang ほか 2026）は、OpenAlex・Crossref・Semantic Scholar のどれにも抄録が無く、抄録を確かめられないため見送りました。"
+    },
+    {
+     "title": "全文が読めなかった論文",
+     "note": "Chen 2001 の PDF は全ページが画像で、文字を取り出せませんでした。Forte ほか 2004 は Wiley・Hindawi・大学リポジトリのいずれもアクセスを拒否されました。どちらも抄録だけで書き、抄録に無いこと（試験の数値、軸受の寸法など）は「書かれていない」と明記しています。"
+    },
+    {
+     "title": "忠実性チェックでの修正",
+     "note": "1回目のチェックで、Li ほか（超臨界CO₂「中」という環境の断定と、熱変形する部品の特定）、Qi ほか（「どちらの優位も示せていない」の限定語の欠落、s2 悪化の主因の書き方、感度解析用の軸受減衰の前提）、Forte ほか（産業応用からの距離の対象のすり替え、「最適減衰」という用語）に med の指摘が出て直し、2回目は3本とも ok でした。Chen 2001 は1回目から ok。low 指摘（延べ約30件）は言い回しの修正で対応しました（Chen の媒体の補足など、一部は据え置き）。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing"
+      ],
+      "hits": 17,
+      "note": "17件（OA 14 / 抄録 3）。arXiv の候補は分野違いばかりで、採用なし。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing"
+      ],
+      "hits": 1,
+      "note": "1件（OA 0 / 抄録 1）。2005年のコーティング論文のみで、今回は採用せず。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability"
+      ],
+      "hits": 9,
+      "note": "9件（OA 5 / 抄録 4）。Qi ほか 2026 を採用。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients"
+      ],
+      "hits": 4,
+      "note": "4件（OA 1 / 抄録 3）。分野違いや書籍が多く、採用なし。"
+     },
+     {
+      "name": "OpenAlex 直接検索（候補の補充）",
+      "scope": "既配信を除いて上位25件を確認。foil は新着順・被引用順（OA 限定）、rotor は被引用順（OA 限定）",
+      "terms": [
+       "foil bearing",
+       "gas foil bearing",
+       "bump foil",
+       "foil journal bearing",
+       "foil thrust bearing",
+       "gas foil",
+       "air foil bearing",
+       "rotordynamic"
+      ],
+      "hits": 25,
+      "note": "各クエリ上位25件。Li ほか 2025、Chen 2001、Forte ほか 2004 はここから採用。"
+     },
+     {
+      "name": "Crossref ・ Semantic Scholar ・ OpenAlex（抄録・被引用の確認）",
+      "scope": "採用候補と見送り候補の抄録・被引用の確認",
+      "terms": [
+       "DOI 指定の照会"
+      ],
+      "hits": 12,
+      "note": "検索ではなく DOI 指定での確認。Elsevier 系は抄録なし。"
+     }
+    ],
+    "note": "候補が少ない日は、collect.mjs の候補に加えて OpenAlex を直接検索して補いました。"
+   },
+   "afterword": "— 編集担当より\n今回いちばん「なるほど」だったのは、ウインドミリングのベイズ更新の論文です。6つの目標をまとめた指標は46.8%よくなったのに、著者自身が、目標のひとつ（第2モードのグループの分裂の傾き）は悪化したと書いていました。それに、第1共振では振幅が基準に近づいても、第2共振では逆に外れました。「合った」と言うとき、何がどこまで合ったのかを分けて見ないといけない、と感じました。抄録だけの3本は、書けることが少ない日でしたが、書かれていない数字を「書かれていない」と書くのも、この配信の仕事だと思っています。"
   }
  ]
 }
