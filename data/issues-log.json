@@ -18993,6 +18993,127 @@
     "note": "候補が少ない日は、collect.mjs の候補に加えて OpenAlex を直接検索して補いました。"
    },
    "afterword": "— 編集担当より\n今回いちばん「なるほど」だったのは、ウインドミリングのベイズ更新の論文です。6つの目標をまとめた指標は46.8%よくなったのに、著者自身が、目標のひとつ（第2モードのグループの分裂の傾き）は悪化したと書いていました。それに、第1共振では振幅が基準に近づいても、第2共振では逆に外れました。「合った」と言うとき、何がどこまで合ったのかを分けて見ないといけない、と感じました。抄録だけの3本は、書けることが少ない日でしたが、書かれていない数字を「書かれていない」と書くのも、この配信の仕事だと思っています。"
+  },
+  {
+   "date": "2026-12-17",
+   "status": "published",
+   "headline": "起動停止時のフォイル摩耗の準3次元モデル・側面給気加圧とサブシンクロナス振れ回り・バランスピストンシールの粗さと偏心・気泡混合流体のダンパシール",
+   "intro": "今号の4本は、すべて抄録ベースです（全文は読めていません）。foil の最新枠は、collect.mjs の候補に分野違いの arXiv 論文と、抄録を取れない Elsevier 系の新着しか無かったため、OpenAlex を直接検索して、抄録を確かめられた ASME Turbo Expo 2026 の Sun ほかを採りました。foil の定番枠は、被引用順の候補から、側面給気加圧の効果を試験とモデルで調べた Kim と San Andrés（2008）を選びました。rotor の最新枠も同じ事情で、OpenAlex の直接検索から、バランスピストンシールを過渡CFDで調べた Anguiano ほか（2026）を採りました。rotor の定番枠は、気泡混合流体の環状ダンパシールを扱う San Andrés（2011）です。どれも抄録の範囲だけで書き、抄録に無い数値や結果は「書かれていない」と明記しています。",
+   "picked": [
+    {
+     "id": "doi:10.1115/gt2026-176245",
+     "title": "起動停止時のガスフォイル軸受–ロータ系におけるフォイル摩耗を予測する準3次元完全連成モデル（Sun ほか 2026）",
+     "why": "検索語「foil bearing」「gas foil bearing」に合う最新の成果で、トップフォイルを梁とみなすと摩耗を過小に見積もるという、モデル化の影響を扱うため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1115/1.2966421",
+     "title": "ガスフォイル軸受の動的性能に対する側面給気加圧の効果（Kim & San Andrés 2008）",
+     "why": "サブシンクロナス振れ回りの開始速度という、フォイル軸受の安定性の核を、試験とモデルで扱う定番で、検索語「foil bearing rotordynamic coefficients」に合うため。被引用は約40（OpenAlex 37・Semantic Scholar 40）。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1115/gt2026-178039",
+     "title": "過渡CFD解析による、バランスピストンシールの偏心と表面粗さがロータダイナミクスに及ぼす影響（Anguiano ほか 2026）",
+     "why": "検索語「seal rotordynamic forces」に合う最新の成果で、シールの力係数を CFD とバルクフローで比べる点が、軸受・シールの動特性の主役にあたるため。抄録ベース。"
+    },
+    {
+     "id": "doi:10.1115/1.4004130",
+     "title": "気泡混合流体を使う環状圧力シールのロータダイナミクス力係数（San Andrés 2011）",
+     "why": "検索語「seal rotordynamic forces」に合う定番で、気体の割合による力係数の変化を扱うため。被引用は OpenAlex 59 件（Semantic Scholar では照合できず、数は掲載せず）。抄録ベース。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "見送った候補",
+     "note": "Elsevier 系の新着（多層スラストガスフォイル軸受の Wang ほか 2026、二重V字ハニカム構造のフォイル軸受の Zhu ほか 2025、セクター型ラビリンスシールの Le ほか 2026）は、OpenAlex・Crossref・Semantic Scholar のどれにも抄録が無く、確かめられないため見送りました。定番枠の Elsevier 系（Forced nonlinear response…）も同じ理由です。Tri-annular seal（ASME・CC BY）の2本は OA ですが、全文の作り込みまでは行わず、今回は見送りました。"
+    },
+    {
+     "title": "忠実性チェックでの修正",
+     "note": "1回目のチェックで、4本すべてに med の指摘が出て直しました（例：Sun ほかの「回転が止まっているとき」という表現、Kim と San Andrés の「かなり大きな不つりあい」（原文は moderately large）と hook の向き、Anguiano ほかの「大きく効く」と多周波数旋回の説明、San Andrés の「深海の油層に移る」という読み違いや、試験で未検証と言い切った書き方）。2回目は4本とも ok で、low 指摘（用語の一般的な説明の印、呼び方の揺れなど）は一部を修正しました。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing"
+      ],
+      "hits": 17,
+      "note": "17件（OA 14 / 抄録 3）。arXiv の候補は分野違いばかりで、抄録を確かめられる候補が無く、OpenAlex の直接検索で補った。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 2ページ目",
+      "terms": [
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing"
+      ],
+      "hits": 7,
+      "note": "7件（OA 0 / 抄録 7）。Kim & San Andrés 2008 はここから採用。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration"
+      ],
+      "hits": 18,
+      "note": "18件（OA 14 / 抄録 4）。arXiv は分野違いばかりで、OpenAlex の直接検索で補った。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 2ページ目",
+      "terms": [
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed"
+      ],
+      "hits": 10,
+      "note": "10件（OA 0 / 抄録 10）。San Andrés 2011 はここから採用。"
+     },
+     {
+      "name": "OpenAlex 直接検索（補い）",
+      "scope": "2025年以降のタイトル検索・抄録あり",
+      "terms": [
+       "foil bearing",
+       "gas bearing rotor",
+       "rotordynamic",
+       "seal rotordynamic",
+       "hydrodynamic bearing rotor"
+      ],
+      "hits": 48,
+      "note": "Sun ほか 2026、Anguiano ほか 2026 はここから採用。件数は各検索の上位15件の合計の目安。"
+     },
+     {
+      "name": "Crossref ・ Semantic Scholar ・ OpenAlex（抄録・被引用の確認）",
+      "scope": "採用候補と見送り候補の抄録・被引用の確認",
+      "terms": [
+       "DOI 指定の照会"
+      ],
+      "hits": 14,
+      "note": "検索ではなく DOI 指定での確認。Elsevier 系は抄録なし。"
+     }
+    ],
+    "note": "候補の抄録が取れない日は、OpenAlex の直接検索で補います。"
+   },
+   "afterword": "— 編集担当より\n今回いちばん「なるほど」だったのは、フォイル摩耗の論文の、トップフォイルを梁として扱うか板として扱うかの話です。抄録は、梁にすると「軸方向に一様にたわむ」と暗に仮定することになり、摩耗を少なく見積もって寿命を楽観的に出してしまう、と書いています。計算を簡単にするための仮定が、答えの向きを偏らせることがあるのだと感じました。もうひとつ、San Andrés の気泡混合シールは、抄録が「予測だから試験が要る」と自分で結んでいて、書いてあることと書いていないことの線引きが分かりやすかったです。今号は4本とも抄録ベースなので、数字は抄録にあるものだけを載せています。"
   }
  ]
 }
