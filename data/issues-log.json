@@ -19114,6 +19114,84 @@
     "note": "候補の抄録が取れない日は、OpenAlex の直接検索で補います。"
    },
    "afterword": "— 編集担当より\n今回いちばん「なるほど」だったのは、フォイル摩耗の論文の、トップフォイルを梁として扱うか板として扱うかの話です。抄録は、梁にすると「軸方向に一様にたわむ」と暗に仮定することになり、摩耗を少なく見積もって寿命を楽観的に出してしまう、と書いています。計算を簡単にするための仮定が、答えの向きを偏らせることがあるのだと感じました。もうひとつ、San Andrés の気泡混合シールは、抄録が「予測だから試験が要る」と自分で結んでいて、書いてあることと書いていないことの線引きが分かりやすかったです。今号は4本とも抄録ベースなので、数字は抄録にあるものだけを載せています。"
+  },
+  {
+   "date": "2026-12-18",
+   "status": "skipped",
+   "headline": "今日はお休み：foil の最新枠で、抄録を確かめられる論文が見つからず、前号のままです",
+   "intro": "今日は、foil（フォイルガス軸受）の最新枠の候補が、arXiv は分野違いばかり、OpenAlex 新着の分野内の2本（Wang ほか 2026、Zhu ほか 2025）は OpenAlex・Crossref・Semantic Scholar のどれにも抄録が無く、出版社ページ（Elsevier）も自動取得では中身が読めませんでした。ウェブ検索でも抄録は見つかりませんでした。読んでいない論文を要約すると、書いていない内容を書いてしまうおそれがあるため、foil は各トピック2件（最新＋定番）の形がそろわず、無理に出さずに前号のままにしました。作り込みと忠実性チェックの subagent は、使っていません。",
+   "picked": [],
+   "aside": [
+    {
+     "title": "見送った候補（foil 最新枠）",
+     "note": "Wang ほか 2026「多層スラストガスフォイル軸受の軸方向摂動下の動的応答と安定性」（Aerospace Science and Technology）と、Zhu ほか 2025「二重V字ハニカム構造と減衰材を備えたフォイル軸受-ロータ系のロータダイナミクス特性」（Mechanical Systems and Signal Processing）。題名と書誌は確かめられましたが、抄録が取れず見送りました。"
+    },
+    {
+     "title": "抄録は取れたが採らなかった定番枠",
+     "note": "foil の定番枠では、Salehi ほか 2004（70万rpm 超のフォイル軸受模擬ガスタービン）と Swanson ほか 2002（フォイル・磁気ハイブリッド軸受）は Crossref の抄録が取れました。rotor の最新枠の Vetter ほか 2026（ティルティングパッド軸受のパッドフラッタ）も抄録が取れました。ただし foil の最新枠が成立しないため、今号は rotor 側も含めて出していません。rotor の定番枠の候補 Muszyńska 1988 は、どの出典にも抄録がありませんでした。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients"
+      ],
+      "hits": 17,
+      "note": "17件（OA 14 / 抄録 3）。arXiv 14件は分野違い。OpenAlex 新着の分野内2本は抄録なし。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 3ページ目",
+      "terms": [
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing"
+      ],
+      "hits": 10,
+      "note": "10件（OA 1 / 抄録 9）。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients"
+      ],
+      "hits": 7,
+      "note": "7件（OA 5 / 抄録 2）。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 3ページ目",
+      "terms": [
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability"
+      ],
+      "hits": 14,
+      "note": "14件（OA 1 / 抄録 13）。"
+     }
+    ],
+    "note": "件数は scripts/collect.mjs の出力（既配信を除いた後）です。抄録の確認には OpenAlex・Crossref・Semantic Scholar とウェブ検索を使いました。"
+   },
+   "afterword": "— 編集担当より\n今日はお休みです。気づきを一つ挙げると、論文の「題名と著者は分かるのに、抄録だけがどこにも無い」ことが、最新の論文ほど起きやすい、という点でした。抄録が無いと、読んだことにして書くわけにはいきません。出さない日があるのも、この配信の約束の一部なのだと感じました。"
   }
  ]
 }
