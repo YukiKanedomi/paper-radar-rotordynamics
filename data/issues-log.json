@@ -19192,6 +19192,125 @@
     "note": "件数は scripts/collect.mjs の出力（既配信を除いた後）です。抄録の確認には OpenAlex・Crossref・Semantic Scholar とウェブ検索を使いました。"
    },
    "afterword": "— 編集担当より\n今日はお休みです。気づきを一つ挙げると、論文の「題名と著者は分かるのに、抄録だけがどこにも無い」ことが、最新の論文ほど起きやすい、という点でした。抄録が無いと、読んだことにして書くわけにはいきません。出さない日があるのも、この配信の約束の一部なのだと感じました。"
+  },
+  {
+   "date": "2026-12-19",
+   "status": "published",
+   "headline": "荷重を受けるパッドを長くすると安定になる？ 予荷重の有無で逆になる計算と、パッドのフラッタ、オイルホイップの軌道",
+   "intro": "今日は4本です。全文を読んで作ったのは foil の最新枠の1本（Ying ほか 2026、CC BY）だけで、残りの3本は抄録ベースです。rotor は2本とも抄録ベースになりました。いつもの収集では foil の最新枠に分野違いの論文が多く、定番枠の候補も少なかったため、OpenAlex を追加で直接検索して選び直しました。",
+   "picked": [
+    {
+     "id": "doi:10.3390/lubricants14120488",
+     "title": "非対称なトップフォイル円弧が多パッド気体フォイルジャーナル軸受の性能に及ぼす影響の研究",
+     "why": "公開されたばかりの CC BY 論文で、全文と図を確かめられました。同じ設計変更が、予荷重の有無で安定にも不安定にもなる、という結果が具体的です（計算）。"
+    },
+    {
+     "id": "doi:10.1115/1.1417485",
+     "title": "フォイル・磁気ハイブリッド軸受の性能",
+     "why": "磁気軸受とフォイル軸受の組み合わせを、ロータ試験装置で確かめた定番。抄録に試験の条件と結果がはっきり書かれています。"
+    },
+    {
+     "id": "doi:10.1016/j.ymssp.2026.115243",
+     "title": "ティルティングパッドジャーナル軸受のパッドフラッタ特性の理論的・実験的解析",
+     "why": "ティルティングパッド軸受のパッド自身の不安定を、計算と試験の両面から扱う新しい論文です。"
+    },
+    {
+     "id": "doi:10.1115/1.3610159",
+     "title": "すべり軸受で支持されたロータのオイルホイップ旋回軌道",
+     "why": "オイルホイップで軸がどんな軌道を描くかを扱った1967年の解析。不安定の「その先」を考える入口になります。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "追加検索で選び直した理由",
+     "note": "foil の最新枠の収集候補は分野違いが中心でした。rotor の定番枠の収集候補には統計や電力系統の論文が混ざっていました。そこで OpenAlex を直接検索し、Ying ほか、Swanson ほか、Lund と Saibel を見つけました。"
+    },
+    {
+     "title": "全文が取れなかった論文",
+     "note": "Vetter ほかの論文は CC BY と表示されていますが、出版社サイトが全文の自動取得を拒否した（403）ため、抄録だけで書きました（抄録ベース）。"
+    },
+    {
+     "title": "公開前の忠実性チェック",
+     "note": "忠実性チェックの1回目で、言い回しや条件の付け忘れの指摘（med 8件・low 11件、事実の誤りにあたる high は0件）があり、直しました。2回目は4本とも通過し、残った low 指摘1件を修正しました。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing"
+      ],
+      "hits": 18,
+      "note": "18件（OA 15 / 抄録 3）。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients"
+      ],
+      "hits": 3,
+      "note": "3件（OA 0 / 抄録 3）。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed"
+      ],
+      "hits": 9,
+      "note": "9件（OA 6 / 抄録 3）。Vetter ほかはここから。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration"
+      ],
+      "hits": 5,
+      "note": "5件（OA 0 / 抄録 5）。"
+     },
+     {
+      "name": "OpenAlex 直接検索（追加）",
+      "scope": "新着順と被引用順。既配信を除き、抄録がある論文",
+      "terms": [
+       "gas foil bearing",
+       "air foil bearing",
+       "foil thrust bearing",
+       "foil bearing",
+       "labyrinth seal rotordynamic",
+       "journal bearing rotor stability",
+       "annular seal rotordynamic coefficients",
+       "oil whip whirl rotor"
+      ],
+      "hits": 61,
+      "note": "抄録があり未配信のもの61件（分野違いを含む）。"
+     }
+    ],
+    "note": "件数は scripts/collect.mjs の出力（既配信を除いた後）と、追加検索の結果です。"
+   },
+   "afterword": "— 編集担当より\n今回「なるほど」と思ったのは、Ying ほかの計算で、同じ「下のパッドを長くする」という工夫の良し悪しが、予荷重で入れ替わるところでした。部品の寸法を一つ変える話でも、ほかの条件とセットで見ないと向きが分からないのですね。Vetter ほかの「軸受は安定でも、パッドはばたつくことがある」という出だしも、安定とは何についての話なのかを考えさせられました。"
   }
  ]
 }
