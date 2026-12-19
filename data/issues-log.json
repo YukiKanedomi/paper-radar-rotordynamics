@@ -19311,6 +19311,78 @@
     "note": "件数は scripts/collect.mjs の出力（既配信を除いた後）と、追加検索の結果です。"
    },
    "afterword": "— 編集担当より\n今回「なるほど」と思ったのは、Ying ほかの計算で、同じ「下のパッドを長くする」という工夫の良し悪しが、予荷重で入れ替わるところでした。部品の寸法を一つ変える話でも、ほかの条件とセットで見ないと向きが分からないのですね。Vetter ほかの「軸受は安定でも、パッドはばたつくことがある」という出だしも、安定とは何についての話なのかを考えさせられました。"
+  },
+  {
+   "date": "2026-12-20",
+   "status": "skipped",
+   "headline": "お休み：foil の候補2本とも、抄録を確かめられませんでした",
+   "intro": "今日は配信をお休みしました。foil の最新枠で未配信の on-topic 候補は、2026年10月号の多層スラストガスフォイル軸受（Wang et al.）の1本だけで、定番枠は San Andrés & Kim 2008 の非線形強制応答などが残っていました。しかしどちらも OpenAlex・Crossref・Semantic Scholar に抄録が無く、出版社ページ（Elsevier・ASME）も開けず（検索で見つかったのは書誌情報と二次的な断片のみ）、中身を確かめられませんでした。抄録なしで要約を書くと推測で埋めることになるため、見送りました。rotor 側には、抄録まで確認できた OA の論文（Mai et al. 2026、PINN による縮約モデルの軸受力計算）がありましたが、foil が成立しない日は号全体を出さないことにしたため、取ってあります。",
+   "picked": [],
+   "aside": {
+    "title": "見送った候補",
+    "note": "foil：Wang et al. 2026（多層スラストガスフォイル軸受の動的応答と安定性）、San Andrés & Kim 2008（ガスフォイル軸受支持ロータの非線形強制応答）はいずれも抄録を取得できず。rotor：Mai et al. 2026（Lubricants, OA）は抄録確認済みで次の機会に回し、Kim & Noah 1996（非線形ジェフコットロータの準周期応答）は抄録の一次情報を確認できませんでした。"
+   },
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv + OpenAlex（最新枠）— foil",
+      "scope": "arXiv＋OpenAlex新着（発行日順・直近数年）",
+      "terms": [
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing"
+      ],
+      "hits": 16,
+      "note": "arXiv分は分野外が大半。on-topic は出版社論文の2本のみ（うち1本は総説）。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— foil",
+      "scope": "被引用上位（2ページ目）",
+      "terms": [
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing"
+      ],
+      "hits": 5,
+      "note": "いずれも有料で抄録が取得できず。"
+     },
+     {
+      "name": "arXiv + OpenAlex（最新枠）— rotor",
+      "scope": "arXiv＋OpenAlex新着（発行日順・直近数年）",
+      "terms": [
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability"
+      ],
+      "hits": 20,
+      "note": "分野外が多い。OAの on-topic は Mai et al. 2026。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— rotor",
+      "scope": "被引用上位（2ページ目）",
+      "terms": [
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients"
+      ],
+      "hits": 7,
+      "note": "on-topic は Kim & Noah 1996 など少数。"
+     }
+    ],
+    "note": "抄録の取得は OpenAlex・Crossref・Semantic Scholar・出版社ページ・Web検索の順に試しましたが、foilの2本は不可でした。"
+   },
+   "afterword": "— 編集担当より\n今日はお休みです。タイトルと書誌情報だけは分かっていても、中身を確かめられない論文を「読んだ」ことにはできません。確かめられる日にきちんと出すほうが、このアプリらしいと思っています。"
   }
  ]
 }
