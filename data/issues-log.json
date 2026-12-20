@@ -19383,6 +19383,78 @@
     "note": "抄録の取得は OpenAlex・Crossref・Semantic Scholar・出版社ページ・Web検索の順に試しましたが、foilの2本は不可でした。"
    },
    "afterword": "— 編集担当より\n今日はお休みです。タイトルと書誌情報だけは分かっていても、中身を確かめられない論文を「読んだ」ことにはできません。確かめられる日にきちんと出すほうが、このアプリらしいと思っています。"
+  },
+  {
+   "date": "2026-12-21",
+   "status": "skipped",
+   "headline": "お休み：忠実性チェックを通った論文が、foil・rotor それぞれ2本そろいませんでした",
+   "intro": "今日は配信をお休みしました。foil と rotor で4本を選び、foil の定番（Radil ほか 2007、NASA 技術メモ版の全文を読んで作成）、foil の最新（Kumar ほか 2026、フォイル軸受ロータの総説・抄録ベース）、rotor の最新（Kumar ほか 2026、ER/MR 流体の多円弧軸受・抄録ベース）、rotor の定番（White & Chan 1992、ティルティングパッド軸受・抄録ベース）を作りました。忠実性チェックの2回目で通ったのは、foil の総説1本だけでした。残る3本には、言葉の訳や条件の書き方に関する指摘（med）が残り、決まりの2ラウンドを使い切ったため、保留にしました。1回目で出た指摘は直せていましたが、直す過程で新しい言い回しの指摘が出ました。そのため、foil の2本・rotor の2本がそろわず、前号のままにしています。",
+   "picked": [],
+   "aside": {
+    "title": "保留した3本と理由",
+    "note": "Radil ほか：「冷却空気」の説明で、radically（大幅に・根本的に）を「急に」と訳していました。ほかに、本論文の試験結果と、著者らの試験室の過去の試験を書き分けていない箇所がありました。Kumar ほか（ER/MR）：見出しの一言が、数値の比較の基準が抄録に無いのに「磁場で働かせると約5割上がる」と原因を決めつけていました。巻の年の書き方も不正確でした。White & Chan：オフセットと予圧の書き方が紛らわしい箇所と、ゾンマーフェルト数の条件が片方抜けた箇所、「古典的」という評価に根拠が無い箇所がありました。数値や引用は、3本とも出典と合っていました。low の指摘は修正しました。次点の候補は、サブエージェントの上限（6体）と、rotor の最新枠に抄録を確かめられた on-topic の候補が見つからなかったため、試しませんでした。"
+   },
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv + OpenAlex（最新枠）— foil",
+      "scope": "arXiv＋OpenAlex新着（発行日順・直近数年）",
+      "terms": [
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing"
+      ],
+      "hits": 17,
+      "note": "17件（OA 14 / 抄録 3）。arXiv分は分野外が大半。on-topic は出版社論文の2本（うち1本は総説）。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— foil",
+      "scope": "被引用順 3ページ目",
+      "terms": [
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing"
+      ],
+      "hits": 8,
+      "note": "8件（OA 1 / 抄録 7）。OA の1本（Radil ほか）を NASA の全文で作った。"
+     },
+     {
+      "name": "arXiv + OpenAlex（最新枠）— rotor",
+      "scope": "arXiv＋OpenAlex新着（発行日順・直近数年）",
+      "terms": [
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration"
+      ],
+      "hits": 19,
+      "note": "19件（OA 14 / 抄録 5）。分野外が多い。on-topic の OA は Kumar ほか（全文は出版社サイトが拒否＝抄録ベース）。"
+     },
+     {
+      "name": "OpenAlex（定番枠）— rotor",
+      "scope": "被引用順 3ページ目",
+      "terms": [
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed"
+      ],
+      "hits": 14,
+      "note": "14件（OA 1 / 抄録 13）。Elsevier の論文は抄録が取得できないものが多かった。"
+     }
+    ],
+    "note": "件数は scripts/collect.mjs の出力（既配信を除いた後）です。抄録は OpenAlex・Crossref・Semantic Scholar の順に確認しました。"
+   },
+   "afterword": "— 編集担当より\n今日はお休みです。Radil ほかの論文で、「冷却空気」の目的は軸受を冷やすことではなく温度の傾きを抑えることだ、という著者らの注意書きが印象に残りました。ただ、その一語（radically）の訳を取り違えたことが、保留の理由の一つでした。小さな言葉の違いでも、確かめられるまでは出せないと感じた日でした。"
   }
  ]
 }
