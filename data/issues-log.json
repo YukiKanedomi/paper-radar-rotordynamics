@@ -19455,6 +19455,124 @@
     "note": "件数は scripts/collect.mjs の出力（既配信を除いた後）です。抄録は OpenAlex・Crossref・Semantic Scholar の順に確認しました。"
    },
    "afterword": "— 編集担当より\n今日はお休みです。Radil ほかの論文で、「冷却空気」の目的は軸受を冷やすことではなく温度の傾きを抑えることだ、という著者らの注意書きが印象に残りました。ただ、その一語（radically）の訳を取り違えたことが、保留の理由の一つでした。小さな言葉の違いでも、確かめられるまでは出せないと感じた日でした。"
+  },
+  {
+   "date": "2026-12-22",
+   "status": "published",
+   "headline": "給油を絞ると不安定になる回転数は上がる。でも手前の余裕は？ 70万rpm超のフォイル軸受試験と、偏心した環状シールも",
+   "intro": "今日は4本です。全文を読んで作ったのは、rotor の最新枠の1本（Ono ほか 2026、J-STAGE で公開）だけです。残りの3本は抄録ベースで、foil は2本とも抄録ベースになりました。",
+   "picked": [
+    {
+     "id": "doi:10.1177/09544062261513517",
+     "title": "より賢いロータダイナミクスへ：フォイル軸受の解析とAIによる状態監視の包括的レビュー",
+     "why": "公開されたばかりの、フォイル軸受ロータの総説です。扱う範囲が抄録にはっきり書かれています。"
+    },
+    {
+     "id": "doi:10.1115/1.2360600",
+     "title": "フォイル軸受で支えた超小型ガスタービン模擬機の、70万rpmを超える回転数での運転",
+     "why": "小さなフォイル軸受を極めて高い回転数で試した定番で、抄録に寸法と回転数が書かれています。"
+    },
+    {
+     "id": "doi:10.1299/jamdsm.2026jamdsm0036",
+     "title": "給油不足の潤滑下でジャーナル軸受に支持された弾性ロータの、シューティング法による数値解析",
+     "why": "全文を読めた新しい論文です。不安定になる回転数と、その手前の余裕を分けて見ています。"
+    },
+    {
+     "id": "doi:10.1115/1.2833515",
+     "title": "平滑環状シールのロータダイナミック係数に対する偏心の影響：理論と実験の比較",
+     "why": "軸が中心にある場合と偏心した場合で、予測の当たり方が違うことを示した定番です。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "差し替えた候補",
+     "note": "foil の定番には、最初 Radil ほか（NASA の技術メモ）を考えましたが、すでに配信済みと分かったので外し、Salehi ほかにしました。昨日のお休みの記録でこの論文を新しい候補として扱っていたのも、同じ重複でした。"
+    },
+    {
+     "title": "全文が取れなかった論文",
+     "note": "rotor の最新枠では、スクイーズフィルムダンパの実験論文（Grigat ほか 2026）の著者原稿が大学のリポジトリにありますが、自動取得は拒否されました（403）。代わりに Ono ほかを選びました。"
+    },
+    {
+     "title": "公開前の忠実性チェック",
+     "note": "1回目で言い回しや範囲の指摘（med 6件・low 11件、事実の誤りにあたる high は0件）があり、直しました。2回目は4本とも通過し、残った low 指摘3件も修正しました。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing"
+      ],
+      "hits": 18,
+      "note": "18件（OA 14 / 抄録 4）。arXiv分は分野違いが中心。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing"
+      ],
+      "hits": 3,
+      "note": "3件（OA 0 / 抄録 3）。いずれも抄録が取れず。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients"
+      ],
+      "hits": 10,
+      "note": "10件（OA 5 / 抄録 5）。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 1ページ目",
+      "terms": [
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability"
+      ],
+      "hits": 7,
+      "note": "7件（OA 1 / 抄録 6）。"
+     },
+     {
+      "name": "OpenAlex 直接検索（追加）・Crossref・NASA NTRS",
+      "scope": "新着順と被引用順。既配信を除く",
+      "terms": [
+       "gas foil bearing",
+       "air foil bearing rotor",
+       "foil thrust bearing",
+       "journal bearing rotor stability",
+       "annular seal rotordynamic coefficients",
+       "tilting pad journal bearing",
+       "squeeze film damper rotor",
+       "journal bearing oil whirl instability rotor"
+      ],
+      "note": "Ono ほかと Marquette ほかはここから。Salehi ほかは Crossref で抄録を確認しました。"
+     }
+    ],
+    "note": "件数は scripts/collect.mjs の出力（既配信を除いた後）です。追加検索は件数を数えていません。"
+   },
+   "afterword": "— 編集担当より\n今回「なるほど」と思ったのは、Ono ほかの計算です。不安定になる回転数が上がると聞くと良いことに見えますが、著者らは、その手前の余裕は小さくなっている可能性がある、と書いています。限界の値が高いことと、そこまでの粘り強さは、別に見るものなのですね。"
   }
  ]
 }
