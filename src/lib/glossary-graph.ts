@@ -22,6 +22,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "フォイル軸受・気体潤滑",
     color: "#1a5e54",
     terms: [
+      "圧縮性数",
       "円弧比（荷重パッド）",
       "バックアップ軸受",
       "荷重分担",
@@ -360,6 +361,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "運転挙動・軌跡",
     color: "#8a6d3b",
     terms: [
+      "基礎加振（ベース加振）",
       "スクワレルケージ弾性支持",
       "剛体–柔軟連成動力学モデル",
       "保持器",
@@ -588,6 +590,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "ロータの安定性・動特性",
     color: "#b4451f",
     terms: [
+      "混合線形化法",
       "平均法",
       "静的平衡点",
       "副次的な傾き軸",
@@ -998,6 +1001,13 @@ export const CATEGORIES: GraphCategory[] = [
 ];
 
 export const CURATED_EDGES: CuratedEdge[] = [
+  // --- 2026-12-23号（Jeon ほか 2026／von Osmanski ほか 2017／Huwiler ほか 2026／Nielsen ほか 2012） ---
+  { from: "極低温フォイル軸受", to: "構造剛性（フォイル軸受）", label: "の冷却試験で、温度が下がると増加した（抄録）" },
+  { from: "バンプフォイル", to: "スティックスリップ", label: "の接点で、固着とすべりが起こりうる（一般的な説明）" },
+  { from: "圧縮性数", to: "レイノルズ方程式", label: "の気体膜の形に現れる無次元の数（一般的な説明）" },
+  { from: "基礎加振（ベース加振）", to: "軸心軌跡", label: "で軌道が大きく振れうる（抄録）" },
+  { from: "混合線形化法", to: "基礎加振（ベース加振）", label: "への強制応答を、速く予測する（抄録）" },
+  { from: "ホールパターンシール", to: "周波数依存ロータダイナミック係数", label: "の係数の周波数依存を、CFDで予測して実験と比較（抄録）" },
   // --- 2026-12-17号（Sun ほか 2026／Kim & San Andrés 2008／Anguiano ほか 2026／San Andrés 2011） ---
   { from: "ガス希薄効果", to: "レイノルズ方程式", label: "を入れた修正版で、ガス膜の圧力を求める（本論文）" },
   { from: "トップフォイル", to: "ペナルティ法（接触判定）", label: "で軸との接触を計算する（本論文）" },

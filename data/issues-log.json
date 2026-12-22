@@ -19573,6 +19573,113 @@
     "note": "件数は scripts/collect.mjs の出力（既配信を除いた後）です。追加検索は件数を数えていません。"
    },
    "afterword": "— 編集担当より\n今回「なるほど」と思ったのは、Ono ほかの計算です。不安定になる回転数が上がると聞くと良いことに見えますが、著者らは、その手前の余裕は小さくなっている可能性がある、と書いています。限界の値が高いことと、そこまでの粘り強さは、別に見るものなのですね。"
+  },
+  {
+   "date": "2026-12-23",
+   "status": "published",
+   "headline": "摩擦まで入れた計算は実験に届くのか：フォイル軸受の定番と、冷やす・揺らす・穴あきシール",
+   "intro": "今日は4本です。全文を読んで作ったのは、foil の定番枠の1本（von Osmanski ほか 2017、デンマーク工科大学の公開リポジトリにある著者版）だけです。残りの3本は抄録ベースで、rotor は2本とも抄録ベースになりました。",
+   "picked": [
+    {
+     "id": "doi:10.1002/jegt.70011",
+     "title": "高速極低温ターボ機械向けコンプライアントフォイル軸受の構造特性とエネルギー散逸特性の実験的研究",
+     "why": "極低温でのフォイル構造の剛性と減衰を、実験で調べた新しい論文です。"
+    },
+    {
+     "id": "doi:10.1016/j.jsv.2017.04.008",
+     "title": "摩擦を考慮した完全連成空気フォイル軸受モデル：理論と実験",
+     "why": "全文が読めて、合った点と合わなかった点の両方が書かれています。"
+    },
+    {
+     "id": "doi:10.1002/jegt.70170",
+     "title": "気体潤滑軸受で支持した剛体ロータへの外部加振：非線形応答と混合線形化応答および実験による検証",
+     "why": "気体軸受ロータが外から揺すられる場合を、300を超える運転点の実験で確かめています。"
+    },
+    {
+     "id": "doi:10.1115/1.4007344",
+     "title": "ホールパターンシールとハニカムシールのロータダイナミック力：CFDに基づく予測手法の検証",
+     "why": "圧縮機で使う穴あきシールの係数予測を、公表実験と比べた定番です。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "全文が取れなかった論文",
+     "note": "Huwiler & Schiffmann は CC BY の公開論文ですが、出版社サイトが自動取得を拒否しました（403）。抄録だけで紹介しています。抄録の取得文では誤差の数値が欠けていたので、数値は載せていません。"
+    },
+    {
+     "title": "公開前の忠実性チェック",
+     "note": "1回目で med 4件と low の指摘があり（high は0件）、直しました。2回目は対象の3本とも通過し、low 指摘2件を修正しました。残る1本は1回目で通過し、low 指摘1件を修正しました。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv ＋ OpenAlex 新着（foil・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing"
+      ],
+      "hits": 17,
+      "note": "17件（OA 14 / 抄録 3）。arXiv分は分野違いが中心。"
+     },
+     {
+      "name": "OpenAlex 被引用順（foil・定番枠）",
+      "scope": "被引用順 2ページ目",
+      "terms": [
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing"
+      ],
+      "hits": 5,
+      "note": "5件（OA 0 / 抄録 5）。"
+     },
+     {
+      "name": "arXiv ＋ OpenAlex 新着（rotor・最新枠）",
+      "scope": "最新枠。既配信を除いた候補",
+      "terms": [
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed"
+      ],
+      "hits": 9,
+      "note": "9件（OA 5 / 抄録 4）。"
+     },
+     {
+      "name": "OpenAlex 被引用順（rotor・定番枠）",
+      "scope": "被引用順 2ページ目",
+      "terms": [
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration"
+      ],
+      "hits": 6,
+      "note": "6件（OA 1 / 抄録 5）。"
+     },
+     {
+      "name": "OpenAlex 直接検索（追加）",
+      "scope": "foil bearing の公開論文。新着順と被引用順、既配信を除く",
+      "terms": [
+       "foil bearing"
+      ],
+      "note": "von Osmanski ほかはここから選びました。"
+     }
+    ],
+    "note": "件数は scripts/collect.mjs の出力（既配信を除いた後）です。追加検索は件数を数えていません。抄録は Crossref と OpenAlex で確かめました。"
+   },
+   "afterword": "— 編集担当より\n今回「なるほど」と思ったのは、von Osmanski ほかの結果です。固有振動数がよく合っても、不つりあいで出る回転より低い振動まで合うとは限らないのですね。合わなかった所を図と一緒に示して、原因は固着かもしれない、と推測として書いているのが印象に残りました。"
   }
  ]
 }
