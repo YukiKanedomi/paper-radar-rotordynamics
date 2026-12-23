@@ -448,6 +448,8 @@ export const CATEGORIES: GraphCategory[] = [
     label: "実験・計測",
     color: "#5f7a8a",
     terms: [
+      "打撃荷重試験（インパクト試験）",
+      "電気接触抵抗(ECR)法",
       "動力学的・構造的相似則",
       "能動渦動減衰・剛性システム",
       "バランシング",
@@ -590,6 +592,8 @@ export const CATEGORIES: GraphCategory[] = [
     label: "ロータの安定性・動特性",
     color: "#b4451f",
     terms: [
+      "レセプタンス",
+      "ビンガムモデル",
       "混合線形化法",
       "平均法",
       "静的平衡点",
@@ -2401,6 +2405,10 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "静的平衡点", to: "オイルホイップ", label: "が不安定になる速度の近くで軌道が現れる（抄録）" },
   { from: "副次的な傾き軸", to: "パッドのフラッタ", label: "の安定解析で考慮が重要（抄録）" },
   { from: "円弧比（荷重パッド）", to: "不安定開始速度(OIS)", label: "を予荷重しだいで上げ下げする（本論文）" },
+  { from: "電気接触抵抗(ECR)法", to: "リフトオフ", label: "で浮上の判定を試みる（抄録）" },
+  { from: "打撃荷重試験（インパクト試験）", to: "直接剛性", label: "や交差の係数を同定するのに使う（抄録）" },
+  { from: "ビンガムモデル", to: "磁気粘性流体", label: "の場に依存する性質を表すのに使う（抄録）" },
+  { from: "レセプタンス", to: "ラブ（ロータ・ステータ接触）", label: "があるときのつり合い条件を立てるのに使う（抄録）" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();

@@ -19680,6 +19680,120 @@
     "note": "件数は scripts/collect.mjs の出力（既配信を除いた後）です。追加検索は件数を数えていません。抄録は Crossref と OpenAlex で確かめました。"
    },
    "afterword": "— 編集担当より\n今回「なるほど」と思ったのは、von Osmanski ほかの結果です。固有振動数がよく合っても、不つりあいで出る回転より低い振動まで合うとは限らないのですね。合わなかった所を図と一緒に示して、原因は固着かもしれない、と推測として書いているのが印象に残りました。"
+  },
+  {
+   "date": "2026-12-24",
+   "status": "published",
+   "headline": "浮いた瞬間をどう測るか、当たりながら回る軸はどう振る舞うか：今号は4本とも抄録ベース",
+   "intro": "今号の4本は、どれも本文を読んでおらず、抄録だけに基づく紹介です。foil の定番候補で本文が読めたのは、以前紹介した熱管理の報告だったため外しました。rotor の最新候補にはCC BYの論文がありましたが、出版社サイトで本文を取れませんでした。",
+   "picked": [
+    {
+     "id": "doi:10.1115/gt2026-178831",
+     "title": "ガスフォイル軸受の浮上（リフトオフ）試験：摩擦トルク測定と電気接触抵抗測定の比較",
+     "why": "軸が浮いたかどうかの判定という、試験の根っこの測り方を扱う最近の報告だからです。"
+    },
+    {
+     "id": "doi:10.1115/1.4002658",
+     "title": "打撃荷重加振によるメタルメッシュフォイル軸受のロータダイナミック力係数の同定",
+     "why": "回っている軸受を叩いて直接・交差の係数を求めた実験で、抄録に具体的な数値があります。定番枠の検索に出た中の別の候補より、フォイル軸受そのものの話なので選びました。"
+    },
+    {
+     "id": "doi:10.1016/j.nxener.2026.101226",
+     "title": "ER/MR流体を用いた多円弧ジャーナル軸受における、ロータの動的安定性と粘性動力損失の最適化",
+     "why": "軸受の形と流体の性質が、不安定になり始める速度にどう効くかを扱う新しい計算の研究です。"
+    },
+    {
+     "id": "doi:10.1243/jmes_jour_1968_010_003_02",
+     "title": "すきま環をはさんだ、振れ回るロータと振動するステータの相互作用",
+     "why": "固定部品との断続的な接触を伴う振れ回りを扱う、よく引かれる古典だからです。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "Thermal Management Techniques for Oil-Free Turbomachinery Systems（Radil ほか）",
+     "note": "定番枠の候補で、NASAの技報版の本文が読めました。ただし技報版はすでに配信していたので外しました。学術誌版とはDOIが違うため、自動の除外をすり抜けていました。"
+    },
+    {
+     "title": "foil の最新枠に別分野の arXiv 論文が多数混入",
+     "note": "今回の候補の大半は軸受と関係のない分野でした。OpenAlex を追加で直接検索して選びました。"
+    },
+    {
+     "title": "Muszynska「Stability of whirl and whip in rotor/bearing systems」(1988)",
+     "note": "有力な定番候補でしたが、抄録を確かめられなかったので見送りました。"
+    },
+    {
+     "title": "忠実性チェック",
+     "note": "1回目は4本とも要修正でした。過去の配信の用語説明を流用したときに、別の論文の話が混ざっていたことなどが原因です。直して2回目で4本とも通りました。2回目のあとに low 指摘 3 件を修正しました。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv＋OpenAlex（collect.mjs）",
+      "scope": "foil",
+      "terms": [
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing",
+       "gas foil bearing"
+      ],
+      "hits": 26,
+      "note": "最新枠16件（OA14/抄録2）・定番枠10件（OA1/抄録9）。定番枠は被引用順 3ページ目。"
+     },
+     {
+      "name": "arXiv＋OpenAlex（collect.mjs）",
+      "scope": "rotor",
+      "terms": [
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed"
+      ],
+      "hits": 18,
+      "note": "最新枠10件（OA5/抄録5）・定番枠8件（OA1/抄録7）。定番枠は被引用順 3ページ目。"
+     },
+     {
+      "name": "OpenAlex（追加の直接検索）",
+      "scope": "foil の最新候補",
+      "terms": [
+       "\"gas foil\" OR \"foil journal bearing\" OR \"foil thrust bearing\" OR \"air foil bearing\"（2026-03-01以降・抄録あり）"
+      ],
+      "hits": 32,
+      "note": "ここから浮上試験の比較の研究を選びました。"
+     },
+     {
+      "name": "OpenAlex（追加の直接検索）",
+      "scope": "rotor の定番候補",
+      "terms": [
+       "rotordynamic",
+       "\"whirl\" AND \"bearing\"",
+       "\"critical speeds\" AND \"rotor\""
+      ],
+      "note": "2012年以前を被引用順で確認しました。"
+     },
+     {
+      "name": "NASA NTRS",
+      "scope": "OA の定番候補さがし",
+      "terms": [
+       "foil bearing test",
+       "foil thrust bearing",
+       "internal friction rotor stability",
+       "rotor rub whirl clearance",
+       "oil whip journal bearing experiment"
+      ],
+      "note": "今号に合う未配信の本文は選べませんでした。"
+     }
+    ],
+    "note": "抄録は OpenAlex、書誌は Crossref で確かめました。"
+   },
+   "afterword": "今回「なるほど」と思ったのは、「浮いた」と言うにも測り方がいる、ということでした。摩擦の力では見えにくい軽い接触が、電気の抵抗なら見えることがある、という話です。何をもって浮いたと呼ぶのかを意識して読むと、ほかの浮上速度の数字も少し違って見えそうだと感じました。\n— 編集担当より"
   }
  ]
 }
