@@ -19794,6 +19794,115 @@
     "note": "抄録は OpenAlex、書誌は Crossref で確かめました。"
    },
    "afterword": "今回「なるほど」と思ったのは、「浮いた」と言うにも測り方がいる、ということでした。摩擦の力では見えにくい軽い接触が、電気の抵抗なら見えることがある、という話です。何をもって浮いたと呼ぶのかを意識して読むと、ほかの浮上速度の数字も少し違って見えそうだと感じました。\n— 編集担当より"
+  },
+  {
+   "date": "2026-12-25",
+   "status": "published",
+   "headline": "大きく振れ回るダンパでは何が起きるか。給油不足の軸受と、フォイル軸受の中の温度・摩擦も",
+   "intro": "4本のうち全文を読んだのは、スクイーズフィルムダンパの会議論文（NASA の技術文書サーバ版）1本です。ほかの3本は本文を読んでおらず、抄録だけに基づく紹介です。foil は2本とも抄録ベースになりました。",
+   "picked": [
+    {
+     "id": "doi:10.1109/i2mtc66907.2026.11694820",
+     "title": "ガスフォイル軸受に完全内蔵した温度計測システム",
+     "why": "温度センサをトップフォイルの一部にするという、測り方そのものの新しい報告だからです。"
+    },
+    {
+     "id": "doi:10.1080/10402000802065345",
+     "title": "バンプ型フォイル軸受に使われる散逸構造の動的モデル",
+     "why": "バンプフォイルの摩擦と変形を時間を追って扱うモデルで、定番枠にふさわしい基礎の話だからです。"
+    },
+    {
+     "id": "doi:10.1016/j.ymssp.2026.114862",
+     "title": "給油不足の軸受に支持されたロータの動的挙動の研究",
+     "why": "給油不足で軸の揺れがどう変わるかを、実験と計算の両方で調べた新しい研究だからです。"
+    },
+    {
+     "id": "ntrs:19850005828",
+     "title": "スクイーズフィルムダンパの力係数に及ぼす流体慣性と乱流の影響",
+     "why": "ダンパの力係数で流体慣性と乱流を扱う論文で、全文を読める版があったからです。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "候補の大半が別分野",
+     "note": "収集プログラムの最新枠には軸受と関係のない論文が多く混じり、定番枠も今回の選定には合いませんでした。OpenAlex を追加で直接検索して選びました。"
+    },
+    {
+     "title": "ダンパの論文の版について",
+     "note": "同じ研究には、ほぼ同じ題名の学術誌版（1986年）があります。今回読んで紹介したのは、NASA の会議録版（1984年）です。"
+    },
+    {
+     "title": "忠実性チェック",
+     "note": "1回目は1本が通過し、3本が要修正でした（事実の誤りにあたる high は0件。限定の抜けや用語の選び方が中心です）。直して2回目で3本とも通りました。通過した1本は low 指摘1件を修正しました。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv＋OpenAlex（collect.mjs）",
+      "scope": "foil",
+      "terms": [
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients",
+       "oil-free turbomachinery bearing"
+      ],
+      "hits": 19,
+      "note": "最新枠16件（OA14/抄録2）・定番枠3件（OA0/抄録3）。定番枠は被引用順 1ページ目。"
+     },
+     {
+      "name": "arXiv＋OpenAlex（collect.mjs）",
+      "scope": "rotor",
+      "terms": [
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration",
+       "rotordynamics",
+       "rotor-bearing system stability"
+      ],
+      "hits": 29,
+      "note": "最新枠21件（OA15/抄録6）・定番枠8件（OA1/抄録7）。定番枠は被引用順 1ページ目。"
+     },
+     {
+      "name": "OpenAlex（追加の直接検索）",
+      "scope": "新着・OA・被引用順",
+      "terms": [
+       "gas foil bearing",
+       "foil thrust bearing",
+       "air foil bearing rotor",
+       "squeeze film damper",
+       "annular seal rotordynamic coefficients",
+       "journal bearing whirl instability",
+       "tilting pad journal bearing dynamic coefficients"
+      ],
+      "note": "バンプフォイルのモデル、給油不足の軸受、ダンパの論文はここで見つけました。"
+     },
+     {
+      "name": "OpenAlex（追加の直接検索）",
+      "scope": "foil の最新候補",
+      "terms": [
+       "\"gas foil\" OR \"foil journal bearing\" OR \"foil thrust bearing\" OR \"air foil bearing\" OR \"foil air bearing\"（2026-01-01以降・抄録あり）"
+      ],
+      "note": "温度計測の報告はここから選びました。"
+     },
+     {
+      "name": "NASA NTRS",
+      "scope": "ダンパの論文の全文",
+      "terms": [
+       "citation 19850005828"
+      ],
+      "note": "PDF を取得して本文を読みました。"
+     }
+    ],
+    "note": "抄録は OpenAlex、書誌は Crossref で確かめました。"
+   },
+   "afterword": "今回「なるほど」と思ったのは、小さな揺れを前提にした係数を、大きな揺れにそのまま使ってよいとは限らない、という話でした。「油が重さを足す」ような効果が、振れが大きくなると逆向きになるという解析です。係数の表を見るときは、どのくらいの揺れを想定した値なのかも気にしてみたいと思いました。\n— 編集担当より"
   }
  ]
 }
