@@ -19903,6 +19903,110 @@
     "note": "抄録は OpenAlex、書誌は Crossref で確かめました。"
    },
    "afterword": "今回「なるほど」と思ったのは、小さな揺れを前提にした係数を、大きな揺れにそのまま使ってよいとは限らない、という話でした。「油が重さを足す」ような効果が、振れが大きくなると逆向きになるという解析です。係数の表を見るときは、どのくらいの揺れを想定した値なのかも気にしてみたいと思いました。\n— 編集担当より"
+  },
+  {
+   "date": "2026-12-26",
+   "status": "published",
+   "headline": "ホワールとホイップを1つの流れで読む。極低温フォイル軸受と、傾いた多孔質軸受も",
+   "intro": "4本のうち全文を読んだのは、Muszynska さんのホワール／ホイップの会議論文（NASA の技術文書サーバ版）1本です。ほかの3本は本文を読んでおらず、抄録だけに基づく紹介です。foil は2本とも抄録ベースになりました。",
+   "picked": [
+    {
+     "id": "doi:10.3390/lubricants0004661553",
+     "title": "マイクロガスタービンの柔軟軸系における弾性フォイルガス軸受",
+     "why": "フォイル軸受を軸系全体の動特性と運転実験まで扱う、公開されたばかりの報告だからです。"
+    },
+    {
+     "id": "doi:10.1115/1.2830598",
+     "title": "極低温用途の乱流フォイル軸受",
+     "why": "気体ではなく液体で潤滑するフォイル軸受の、動的な係数と安定性を扱う研究だからです。"
+    },
+    {
+     "id": "doi:10.1002/jtrb.70041",
+     "title": "二層多孔質ジャーナル軸受のミスアライメントとホワール不安定",
+     "why": "軸の傾きと振れ回りの安定限界という、軸受力学の中心の話だからです。"
+    },
+    {
+     "id": "ntrs:19940029685",
+     "title": "流体ホワールと流体ホイップのモードに関する実験的・解析的研究",
+     "why": "軸受やシールの自励振動を式と実験の両方で示していて、全文を読める版があったからです。"
+    }
+   ],
+   "aside": [
+    {
+     "title": "候補の多くが別分野",
+     "note": "収集プログラムの arXiv の最新枠は、今日は軸受と関係のない論文が目立ちました。"
+    },
+    {
+     "title": "フォイル軸受の新着は本文を取れず",
+     "note": "Lubricants はオープンアクセス誌ですが、PDF の取得が 403 で断られたため、抄録だけで紹介しています。"
+    },
+    {
+     "title": "忠実性チェック",
+     "note": "1回目は4本とも要修正でした（事実の誤りにあたる high は0件、med 7件、low 7件）。直して2回目で4本とも通りました。2回目の low 指摘2件は修正しました。"
+    }
+   ],
+   "searchLog": {
+    "sources": [
+     {
+      "name": "arXiv＋OpenAlex（collect.mjs）",
+      "scope": "foil",
+      "terms": [
+       "oil-free turbomachinery bearing",
+       "gas foil bearing",
+       "bump foil bearing",
+       "air foil journal bearing",
+       "foil thrust bearing",
+       "compliant foil bearing",
+       "foil bearing rotordynamic coefficients"
+      ],
+      "hits": 26,
+      "note": "最新枠17件（OA15/抄録2）・定番枠9件（OA0/抄録9）。定番枠は被引用順 2ページ目。"
+     },
+     {
+      "name": "arXiv＋OpenAlex（collect.mjs）",
+      "scope": "rotor",
+      "terms": [
+       "rotordynamics",
+       "rotor-bearing system stability",
+       "unbalance response",
+       "critical speed",
+       "whirl instability",
+       "bearing stiffness damping coefficients",
+       "seal rotordynamic forces",
+       "subsynchronous vibration"
+      ],
+      "hits": 21,
+      "note": "最新枠10件（OA6/抄録4）・定番枠11件（OA1/抄録10）。定番枠は被引用順 2ページ目。"
+     },
+     {
+      "name": "NASA NTRS（全文のある定番をさがす）",
+      "scope": "foil / rotor",
+      "terms": [
+       "foil bearing rotordynamic",
+       "foil air bearing experimental",
+       "foil thrust bearing test",
+       "foil bearing stability damping",
+       "rotor whirl instability experimental",
+       "annular seal rotordynamic coefficients test",
+       "squeeze film damper experimental rotor",
+       "journal bearing stiffness damping experiment",
+       "subsynchronous whirl turbopump",
+       "critical speed flexible rotor balancing damper",
+       "compliant foil gas bearing",
+       "gas foil journal bearing load capacity",
+       "foil bearing dynamic coefficients",
+       "foil bearing cryogenic turbopump",
+       "oil-free turbocharger foil",
+       "foil bearing NASA TM DellaCorte",
+       "Heshmat foil bearing",
+       "air lubricated compliant bearing analysis"
+      ],
+      "note": "ホワール／ホイップの会議論文はここで見つけ、PDF を読みました。"
+     }
+    ],
+    "note": "抄録とメタデータは OpenAlex・Crossref で確かめました。"
+   },
+   "afterword": "今回「なるほど」と思ったのは、ホワールとホイップを別々の名前の別々の現象として覚えるより、同じ流体の力から生じて、回転を上げると移り変わっていくものとして見ると整理しやすい、という点でした。振動数が回転についていくのか、軸の固有振動数のあたりにとどまるのか。そこに注目して波形を見るのが面白そうです。\n— 編集担当より"
   }
  ]
 }

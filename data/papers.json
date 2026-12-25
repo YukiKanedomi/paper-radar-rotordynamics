@@ -11,9 +11,9 @@
    "std": "標準",
    "expert": "専門"
   },
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-26",
   "note": "収集は /collect（arXiv＋OpenAlex）。OA=全文ベース、非OA=抄録ベースと明記。被引用は概数。",
-  "currentIssue": "2026-12-25"
+  "currentIssue": "2026-12-26"
  },
  "papers": [
   {
@@ -71584,7 +71584,6 @@
    "source": "openalex",
    "oa": false,
    "dateAdded": "2026-12-25",
-   "issue": "2026-12-25",
    "status": "unread",
    "title": "Fully-Integrated Temperature Measurement System in Gas Foil Bearings",
    "titleJa": "ガスフォイル軸受に完全内蔵した温度計測システム",
@@ -71688,7 +71687,6 @@
    "source": "openalex",
    "oa": false,
    "dateAdded": "2026-12-25",
-   "issue": "2026-12-25",
    "status": "unread",
    "title": "A Dynamic Model for Dissipative Structures used in Bump-Type Foil Bearings",
    "titleJa": "バンプ型フォイル軸受に使われる散逸構造の動的モデル",
@@ -71796,7 +71794,6 @@
    "source": "openalex",
    "oa": false,
    "dateAdded": "2026-12-25",
-   "issue": "2026-12-25",
    "status": "unread",
    "title": "Investigation into the dynamic behaviour of rotors supported on starved bearings",
    "titleJa": "給油不足の軸受に支持されたロータの動的挙動の研究",
@@ -71908,7 +71905,6 @@
    "source": "openalex",
    "oa": true,
    "dateAdded": "2026-12-25",
-   "issue": "2026-12-25",
    "status": "unread",
    "title": "Effects of Fluid Inertia and Turbulence on Force Coefficients for Squeeze Film Dampers",
    "titleJa": "スクイーズフィルムダンパの力係数に及ぼす流体慣性と乱流の影響",
@@ -72078,6 +72074,550 @@
      "tag": "学術誌版（本文は未確認）",
      "title": "J. Eng. Gas Turbines Power 108(2), 332-339 (1986)",
      "url": "https://doi.org/10.1115/1.3239908"
+    }
+   ]
+  },
+  {
+   "dateAdded": "2026-12-26",
+   "issue": "2026-12-26",
+   "status": "unread",
+   "equations": [],
+   "id": "doi:10.3390/lubricants0004661553",
+   "topic": "foil",
+   "stream": "latest",
+   "source": "openalex",
+   "oa": false,
+   "title": "Elastic Foil Gas Bearing in High-Speed Direct-Drive Flexible Shaft System of a Micro Gas Turbine: Analysis of Performance and Dynamic Characteristics",
+   "titleJa": "マイクロガスタービンの高速直結柔軟軸系における弾性フォイルガス軸受：性能と動特性の解析",
+   "authors": "Hao Lin, Yuge Han, Leiming Song, Xin Wei",
+   "year": 2026,
+   "venue": "Lubricants 15(1), 4",
+   "doi": "10.3390/lubricants0004661553",
+   "url": "https://doi.org/10.3390/lubricants0004661553",
+   "pdfUrl": "",
+   "citationNote": "抄録ベースの紹介（オープンアクセス誌だが、本文は取得できず読んでいない）",
+   "hook": "フォイル軸受で支える二スパン柔軟軸を、63,000 rpmまで実験で安定性確認",
+   "levels": {
+    "easy": {
+     "tldr": "マイクロガスタービンのしなる軸を、空気（気体）の膜で支えるフォイル軸受と組み合わせて調べた研究です。",
+     "problem": "軸受をいくつも使う二スパンのしなる軸系は、構造や配置の設計がどんな場合にも通用するわけではない、と述べています。",
+     "method": "軸受の性能を計算し、軸の揺れ方の数値モデルを作り、実験で確かめました。",
+     "result": "0〜63,000 rpmの範囲で動的な安定性を実験で確認したと報告しています。",
+     "limit": "抄録だけに基づく紹介です。軸受の寸法や係数の値、安定の判定のしかたは分かりません。"
+    },
+    "std": {
+     "tldr": "永久磁石ロータ・高速カップリング・圧縮機羽根車・タービンからなるマイクロガスタービン軸系を提示し、弾性フォイルガス軸受の動剛性・減衰と軸系の臨界速度・安定性を調べた研究。",
+     "problem": "マイクロガスタービンは二スパン多支持の柔軟軸を採るが、その構造設計と配置は普遍的に適用できるものではないとする。",
+     "method": "軸受性能を計算して動剛性と減衰係数を求め、軸系動力学の数値モデルを構築。モーダル実験で数値計算を検証し、カップリングと軸受の影響を解析したうえで運転実験を行った。",
+     "result": "0〜63,000 rpmで動的安定性を確認。カップリングの1次危険速度を通過でき、63,000 rpmの高速運転で安定を保てるとしている。",
+     "limit": "抄録のみ。諸元、係数の数値、カップリングや軸受の影響の具体的な内容は抄録に書かれていない。"
+    },
+    "expert": {
+     "tldr": "弾性フォイルガス軸受と弾性カップリングをもつ double-span multi-support 柔軟軸系の臨界速度・動的安定性を、数値解析、モーダル実験、運転実験で評価。",
+     "problem": "当該形式の軸系は構造設計・配置の汎用性がないという問題意識。",
+     "method": "軸受の動剛性・減衰係数を算出し、軸系の動力学数値モデルを構築して、数値計算の結果をモーダル実験で検証。弾性カップリングと弾性フォイル軸受の影響を解析。",
+     "result": "0〜63,000 rpmで安定性を実験確認。カップリングの1次危険速度の通過と63,000 rpmでの安定を述べる。",
+     "limit": "抄録ベース。軸受モデル、係数値、モーダル実験の一致度、振動レベルは抄録に示されていない。"
+    }
+   },
+   "figures": [
+    {
+     "type": "concept",
+     "src": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 300' font-family='sans-serif'><rect width='600' height='300' fill='#faf9f5'/><text x='300' y='26' font-size='14' text-anchor='middle' fill='#1a5e54'>検討の流れ（抄録の記述）</text><rect x='20' y='40' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='58' font-size='12' fill='#1a5e54'>対象</text><text x='34' y='74' font-size='11' fill='#555'>永久磁石ロータ・高速カップリング・圧縮機羽根車・タービンの軸系</text><rect x='20' y='90' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='108' font-size='12' fill='#1a5e54'>軸受</text><text x='34' y='124' font-size='11' fill='#555'>弾性フォイルガス軸受の性能を計算し、動剛性と減衰係数を得る</text><rect x='20' y='140' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='158' font-size='12' fill='#1a5e54'>軸系</text><text x='34' y='174' font-size='11' fill='#555'>数値モデルで臨界速度と安定性を解析し、モーダル実験で検証</text><rect x='20' y='190' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='208' font-size='12' fill='#1a5e54'>運転実験</text><text x='34' y='224' font-size='11' fill='#555'>0〜63,000 rpmの範囲で動的安定性を確認</text><text x='300' y='282' font-size='11' text-anchor='middle' fill='#c46a3a'>模式・実データではない</text></svg>",
+     "caption": "抄録の記述を整理した図（模式・実データではない。論文の図ではない）。",
+     "credit": "",
+     "creditUrl": ""
+    }
+   ],
+   "numbers": [
+    {
+     "v": "63,000 rpm",
+     "l": "実験で安定性を確認した速度範囲の上端（下端は0）"
+    }
+   ],
+   "terms": [
+    {
+     "term": "ガスフォイル軸受",
+     "def": "薄い金属箔の弾性支持と気体の膜で軸を浮かせて支える軸受。（一般的な説明）"
+    },
+    {
+     "term": "マイクロガスタービン",
+     "def": "小型のガスタービン。高速で回る軸で発電などを行う。（一般的な説明）"
+    },
+    {
+     "term": "軸受の剛性・減衰係数",
+     "def": "軸が少し動いたときに軸受が返す力を、変位に比例する分（剛性）と速度に比例する分（減衰）で表した係数。（一般的な説明）"
+    },
+    {
+     "term": "危険速度",
+     "def": "回転数が軸系の固有振動数と合い、振れが大きくなる回転速度。（一般的な説明）"
+    },
+    {
+     "term": "弾性カップリング",
+     "def": "軸と軸をつなぐ継手のうち、わずかなたわみやずれを許すもの。（一般的な説明）"
+    },
+    {
+     "term": "固有振動数",
+     "def": "構造が外力なしで自由に振動するときの振動数。（一般的な説明）"
+    }
+   ],
+   "trivia": [
+    {
+     "label": "掲載誌",
+     "text": {
+      "easy": "公開されたばかりの論文で、誰でも読めるライセンス（CC BY）の雑誌に載っています。",
+      "std": "Crossref の公開日は 2026年12月24日、ライセンスは CC BY 4.0 です。",
+      "expert": "Lubricants 15巻1号、論文番号4（Crossref 公開日 2026-12-24、CC BY 4.0）。"
+     }
+    }
+   ],
+   "deepDive": [
+    {
+     "title": "カップリングの危険速度を「通過する」とは",
+     "body": {
+      "easy": "回転を上げていく途中に、軸をつなぐ部品が大きく揺れやすい速度があり、そこを越えても安定だったという報告です。",
+      "std": "抄録は、カップリングの1次危険速度を通過でき、高速域でも動的安定を保てるとしています。通過時の振幅の大きさは抄録にありません。",
+      "expert": "抄録は coupling の first-order critical speed の通過に言及するのみで、その速度値・通過時の応答・減衰比は示していない。"
+     }
+    }
+   ],
+   "related": [
+    {
+     "tag": "原文（OA・CC BY）",
+     "title": "Lubricants 掲載ページ",
+     "url": "https://doi.org/10.3390/lubricants0004661553"
+    }
+   ]
+  },
+  {
+   "dateAdded": "2026-12-26",
+   "issue": "2026-12-26",
+   "status": "unread",
+   "equations": [],
+   "id": "doi:10.1115/1.2830598",
+   "topic": "foil",
+   "stream": "classic",
+   "source": "openalex",
+   "oa": false,
+   "title": "Turbulent Flow Foil Bearings for Cryogenic Applications",
+   "titleJa": "極低温用途の乱流フォイル軸受",
+   "authors": "Luis San Andrés",
+   "year": 1995,
+   "venue": "Journal of Tribology 117(1), 185-195",
+   "doi": "10.1115/1.2830598",
+   "url": "https://doi.org/10.1115/1.2830598",
+   "pdfUrl": "",
+   "citationNote": "抄録ベースの紹介（本文は読んでいない）",
+   "hook": "液体酸素で潤滑するフォイル軸受を、剛体面の軸受と数値予測で比べた研究",
+   "levels": {
+    "easy": {
+     "tldr": "極低温のターボ機械の軸を支える案として出されたフォイル軸受を、液体で潤滑する場合について計算で予測した研究です。",
+     "problem": "転がり軸受だけでは届かない寿命と回転速度が、この軸受で得られると著者は述べています。",
+     "method": "乱れた液体の流れの式と、簡単な弾性支持のモデルを組み合わせて計算しました。液体の温度は一定とみなしています。",
+     "result": "液体酸素の高速用途では、荷重と軸のずれの関係が直線的になるなどの利点が示された、と述べています。",
+     "limit": "計算による予測です。抄録からは実験の有無は読み取れず、数値の大きさも分かりません。"
+    },
+    "std": {
+     "tldr": "極低温ターボ機械のロータ支持に提案されたフォイル軸受を、乱流バルクフロー解析で評価し、剛体面軸受と比較した研究。",
+     "problem": "転がり軸受単独では達成できない寿命と回転速度を、流体膜フォイル軸受が提供するとする。",
+     "method": "単純な弾性マトリクスをもつフォイル軸受内の、物性が変化する液体の乱流バルクフローに対する等温解析。液体酸素の高速用途で3パッドフォイル軸受と剛体面軸受の静・動特性を数値予測。",
+     "result": "荷重と偏心の関係の線形性、ロータダイナミック係数の一様さ、安定性の良さを、フォイル軸受の主な利点として挙げる。加振振動数と箔の構造減衰が動的係数に及ぼす影響も論じる。",
+     "limit": "数値予測であり、抄録に係数の値や比較の定量結果はない。"
+    },
+    "expert": {
+     "tldr": "LOX を潤滑流体とする3パッドフォイル軸受の静的・動的力性能を、等温・可変物性の乱流バルクフロー解析で剛体面軸受と対比。",
+     "problem": "極低温ターボ機械で、転がり軸受単独では得られない system life と rotor speed を狙う支持要素という位置づけ。",
+     "method": "弾性構造は simple elastic matrix として扱う。動的力係数について励振振動数と foil structural damping の影響を検討。",
+     "result": "著者は linearity of load–eccentricity、uniform rotordynamic coefficients、overall unsurpassed stability conditions を利点として述べる（著者の評価）。",
+     "limit": "抄録ベース。等温の仮定を含む解析で、実験検証の記述は抄録にない。"
+    }
+   },
+   "figures": [
+    {
+     "type": "concept",
+     "src": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 300' font-family='sans-serif'><rect width='600' height='300' fill='#faf9f5'/><text x='300' y='26' font-size='14' text-anchor='middle' fill='#1a5e54'>比較の組み立て（抄録の記述）</text><rect x='20' y='40' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='58' font-size='12' fill='#1a5e54'>対象</text><text x='34' y='74' font-size='11' fill='#555'>極低温ターボ機械のロータを支える流体膜フォイル軸受</text><rect x='20' y='90' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='108' font-size='12' fill='#1a5e54'>解析</text><text x='34' y='124' font-size='11' fill='#555'>物性が変化する液体の乱流バルクフロー（等温）＋単純な弾性支持</text><rect x='20' y='140' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='158' font-size='12' fill='#1a5e54'>比較</text><text x='34' y='174' font-size='11' fill='#555'>液体酸素の高速用途で、3パッドフォイル軸受と剛体面軸受</text><rect x='20' y='190' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='208' font-size='12' fill='#1a5e54'>検討項目</text><text x='34' y='224' font-size='11' fill='#555'>静特性と動特性。加振振動数と箔の構造減衰の影響</text><text x='300' y='282' font-size='11' text-anchor='middle' fill='#c46a3a'>模式・実データではない</text></svg>",
+     "caption": "抄録の記述を整理した図（模式・実データではない。論文の図ではない）。",
+     "credit": "",
+     "creditUrl": ""
+    }
+   ],
+   "numbers": [
+    {
+     "v": "3パッド",
+     "l": "比較に使ったフォイル軸受の構成"
+    }
+   ],
+   "terms": [
+    {
+     "term": "極低温フォイル軸受",
+     "def": "液体酸素などの極低温の流体を潤滑に使うフォイル軸受。（一般的な説明）"
+    },
+    {
+     "term": "バルクフロー解析",
+     "def": "膜の厚さ方向に平均した流速と圧力で、薄い流れを扱う解析。（一般的な説明）"
+    },
+    {
+     "term": "軸受の剛性・減衰係数",
+     "def": "軸が少し動いたときに軸受が返す力を、変位に比例する分（剛性）と速度に比例する分（減衰）で表した係数。（一般的な説明）"
+    },
+    {
+     "term": "構造減衰",
+     "def": "弾性構造の内部の摩擦などで、振動のエネルギーが失われる効果。（一般的な説明）"
+    },
+    {
+     "term": "偏心率 ε",
+     "def": "軸の中心が軸受の中心からずれた量を、半径すきまで割った値。（一般的な説明）"
+    },
+    {
+     "term": "剛体面軸受",
+     "def": "弾性でたわむ部分を持たず、固い面で油膜などを受ける軸受。（一般的な説明）"
+    }
+   ],
+   "trivia": [
+    {
+     "label": "著者",
+     "text": {
+      "easy": "San Andrés さんが1人で書いた論文です。",
+      "std": "著者は Luis San Andrés の単著で、ASME Journal of Tribology に掲載されています。",
+      "expert": "単著（L. San Andrés）、J. Tribol. 117(1) 185–195。"
+     }
+    }
+   ],
+   "deepDive": [
+    {
+     "title": "気体ではなく液体のフォイル軸受",
+     "body": {
+      "easy": "この研究は、気体ではなく液体酸素を使う場合を扱っています。",
+      "std": "この研究の解析は、液体の乱れた流れ（乱流）を扱います。液体の物性の変化も考慮しています。",
+      "expert": "対象は turbulent bulk-flow の液体フォイル軸受で、流体物性の変化を含み、温度は一定とする。"
+     }
+    }
+   ],
+   "related": [
+    {
+     "tag": "原文（抄録）",
+     "title": "J. Tribology 117(1), 185-195",
+     "url": "https://doi.org/10.1115/1.2830598"
+    }
+   ]
+  },
+  {
+   "dateAdded": "2026-12-26",
+   "issue": "2026-12-26",
+   "status": "unread",
+   "equations": [],
+   "id": "doi:10.1002/jtrb.70041",
+   "topic": "rotor",
+   "stream": "latest",
+   "source": "openalex",
+   "oa": false,
+   "title": "Misalignment, Couple Stresses and Whirl Instability in Double‐Layered Porous Journal Bearings: A Verified Linear and Nonlinear Stability Analysis",
+   "titleJa": "二層多孔質ジャーナル軸受のミスアライメント・偶応力とホワール不安定：検証した線形・非線形安定性解析",
+   "authors": "Shitendu Some, Sisir Kumar Guha",
+   "year": 2026,
+   "venue": "Journal of Tribology（e70041）",
+   "doi": "10.1002/jtrb.70041",
+   "url": "https://doi.org/10.1002/jtrb.70041",
+   "pdfUrl": "",
+   "citationNote": "抄録ベースの紹介（本文は読んでいない）",
+   "hook": "軸の傾きは向きしだいで安定限界を上げも下げもする、という解析",
+   "levels": {
+    "easy": {
+     "tldr": "外から圧力をかけて潤滑剤を送る、二層の多孔質の軸受で、軸が傾いていると振れ回りの不安定がどう変わるかを計算した研究です。",
+     "problem": "こうした軸受の軸はまっすぐ揃っていることがまれなのに、これまでの非線形の計算は揃っていると仮定していた、と述べています。",
+     "method": "軸受の全長にわたって圧力の式を解き、傾き、潤滑流体の性質（添加物の影響など）、表面のすべりを入れました。",
+     "result": "ある向きの傾きは安定の限界を上げ、別の向きの傾きは効果が弱く、不安定側に働くこともありました。",
+     "limit": "抄録だけに基づく紹介です。結果は計算によるもので、適用できる条件の細部は本文を読んでいません。"
+    },
+    "std": {
+     "tldr": "外部加圧式の二層多孔質ジャーナル軸受を対象に、ミスアライメント下の線形・非線形安定性を、偶応力流体・速度すべり・添加剤の浸透を含めて解析した研究。",
+     "problem": "先行の非線形解析は軸が揃っていると仮定し、軸受長の半分だけを解いていた。",
+     "method": "修正レイノルズ方程式を全長で解き、二層のダルシー流れをディリクレ–ノイマン作用素に縮約し、レイノルズのキャビテーション条件を相補性問題として課す。",
+     "result": "偏心ベクトルに垂直な向きの傾きは臨界質量パラメータを、傾き度0.4で26%、0.8で118%高める（交差減衰の低下と直接剛性の増加による）。偏心面内の傾きは弱く、不安定化する場合もある。偶応力は安定化、すべりは不安定化。",
+     "limit": "抄録のみ。条件（偏心率、多孔層の諸元など）は抄録にない。比較に使った実測は公表値。"
+    },
+    "expert": {
+     "tldr": "misaligned な double-layered porous journal bearing（externally pressurised）の線形／非線形安定限界を couple-stress、velocity slip、additive percolation 込みで評価。",
+     "problem": "aligned journal と half-length の仮定を外す。",
+     "method": "全長の modified Reynolds 方程式、二層 Darcy 流の DtN 作用素への厳密縮約、Reynolds cavitation の相補性定式化。Raimondi–Boyd と1.8%以内、公表された傾きの実測を大きさ約7%・向き5°で再現。",
+     "result": "満液の軸受で、質量保存型キャビテーションにしても臨界質量パラメータの変化は2.5%未満、動的に変化する傾きはコニカルモードのしきい値を高々9%上げる。線形と非線形のしきい値は0.1%以内で一致。しきい値を超えると振れ回りは端部で膜破断に至るまで成長し、著者は線形しきい値を信頼できる設計限界とする。",
+     "limit": "抄録ベース。上記の数値の前提条件は本文未確認。"
+    }
+   },
+   "figures": [
+    {
+     "type": "concept",
+     "src": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 300' font-family='sans-serif'><rect width='600' height='300' fill='#faf9f5'/><text x='300' y='26' font-size='14' text-anchor='middle' fill='#1a5e54'>傾きの向きと安定性（抄録の記述）</text><rect x='20' y='40' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='58' font-size='12' fill='#1a5e54'>偏心ベクトルに垂直な傾き</text><text x='34' y='74' font-size='11' fill='#555'>臨界質量パラメータが上がる（交差減衰が下がり直接剛性が上がる）</text><rect x='20' y='90' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='108' font-size='12' fill='#1a5e54'>偏心面内の傾き</text><text x='34' y='124' font-size='11' fill='#555'>影響は弱く、不安定側に働く場合もある</text><rect x='20' y='140' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='158' font-size='12' fill='#1a5e54'>流体とすべり</text><text x='34' y='174' font-size='11' fill='#555'>偶応力は安定化、すべりは不安定化</text><rect x='20' y='190' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='208' font-size='12' fill='#1a5e54'>しきい値を超えると</text><text x='34' y='224' font-size='11' fill='#555'>振れ回りが軸受端部の膜破断まで成長する</text><text x='300' y='282' font-size='11' text-anchor='middle' fill='#c46a3a'>模式・実データではない</text></svg>",
+     "caption": "抄録の記述を整理した図（模式・実データではない。論文の図ではない）。",
+     "credit": "",
+     "creditUrl": ""
+    }
+   ],
+   "numbers": [
+    {
+     "v": "+26% / +118%",
+     "l": "偏心に垂直な傾き度0.4／0.8での臨界質量パラメータの上昇"
+    },
+    {
+     "v": "0.1%以内",
+     "l": "線形と非線形のしきい値の一致"
+    },
+    {
+     "v": "1.8%以内",
+     "l": "Raimondi–Boyd のデータとの一致"
+    }
+   ],
+   "terms": [
+    {
+     "term": "ミスアライメント",
+     "def": "軸と軸受の中心線が、平行からずれたり傾いたりしている状態。（一般的な説明）"
+    },
+    {
+     "term": "ホワール",
+     "def": "軸の中心が軸受の中で回るように振れ回る運動。（一般的な説明）"
+    },
+    {
+     "term": "臨界質量パラメータ",
+     "def": "ロータの質量を無次元化した値で、これを超えると不安定になるという境目。（一般的な説明）"
+    },
+    {
+     "term": "偶応力流体",
+     "def": "微細な添加物などの影響を、応力のモーメントとして取り入れた流体のモデル。（一般的な説明）"
+    },
+    {
+     "term": "多孔質軸受",
+     "def": "細かい孔をもつ材料を通して潤滑流体が出入りする軸受。（一般的な説明）"
+    },
+    {
+     "term": "レイノルズ方程式",
+     "def": "薄い潤滑膜の圧力分布を決める基本の式。（一般的な説明）"
+    },
+    {
+     "term": "交差減衰",
+     "def": "ある方向の速度に対して、直交する方向に働く減衰力を表す係数。（一般的な説明）"
+    }
+   ],
+   "trivia": [
+    {
+     "label": "題名",
+     "text": {
+      "easy": "題名に「検証した」とあるように、Raimondi–Boyd のデータや公表された測定と照らし合わせています。",
+      "std": "題名の \"Verified\" に対応して、抄録は Raimondi–Boyd のデータと公表された傾きの実測との照合を示しています。",
+      "expert": "照合先は Raimondi–Boyd のデータ（1.8%以内）と公表された journal tilt の実測（大きさ約7%、向き5°）。"
+     }
+    }
+   ],
+   "deepDive": [
+    {
+     "title": "傾きは「悪者」とは限らない",
+     "body": {
+      "easy": "この計算では、軸の傾きの向きによって安定の限界が上がりました。",
+      "std": "抄録の結果では、傾きの影響は向きで変わります。安定限界が上がる向きでも、軸受の摩耗や片当たりなど他の影響は、抄録では扱いが述べられていません。",
+      "expert": "垂直方向の傾きによる臨界質量の上昇は cross-coupled damping の低下と direct stiffness の上昇に帰されている。荷重容量や最小膜厚への影響は抄録にない。"
+     }
+    }
+   ],
+   "related": [
+    {
+     "tag": "原文（抄録）",
+     "title": "Journal of Tribology（Wiley）e70041",
+     "url": "https://doi.org/10.1002/jtrb.70041"
+    }
+   ]
+  },
+  {
+   "dateAdded": "2026-12-26",
+   "issue": "2026-12-26",
+   "status": "unread",
+   "equations": [
+    {
+     "tex": "\\begin{gathered}D(\\dot s_3-j\\lambda\\Omega s_3)\\\\+\\,(K_B+K_3+K_4)s_3\\\\+\\,s_3\\psi(|s_3|)-K_3s_2=0\\end{gathered}",
+     "caption": "流体力が働く位置（軸受またはシール）の運動方程式（原文 式(1)の3本目）。Dは流体の減衰、K_Bは流体の剛性、λは周方向の平均速度比、Ωは回転速度、ψは非線形剛性。"
+    },
+    {
+     "tex": "\\begin{gathered}\\omega_1\\approx\\lambda\\Omega\\\\\\omega_{2,3}\\approx\\omega_{ni}\\quad(i=1,2)\\end{gathered}",
+     "caption": "ホワール振動数（上）とホイップ振動数（下）の最も粗い近似（原文 式(6)(7)に先立つ本文の記述）。ω_niはロータの固有振動数。"
+    }
+   ],
+   "id": "ntrs:19940029685",
+   "topic": "rotor",
+   "stream": "classic",
+   "source": "openalex",
+   "oa": true,
+   "title": "Experimental and Analytical Study on Fluid Whirl and Fluid Whip Modes",
+   "titleJa": "流体ホワールと流体ホイップのモードに関する実験的・解析的研究",
+   "authors": "Agnes Muszynska",
+   "year": 1994,
+   "venue": "NASA Lewis Research Center, Rotordynamic Instability Problems in High-Performance Turbomachinery, 1993（会議録）277–291頁",
+   "doi": "",
+   "url": "https://ntrs.nasa.gov/citations/19940029685",
+   "pdfUrl": "https://ntrs.nasa.gov/api/citations/19940029685/downloads/19940029685.pdf",
+   "citationNote": "NASA NTRS の全文に基づく",
+   "hook": "ホワールもホイップも同じ源から生じるとして、軸全体の振れ方をモードで見せる",
+   "levels": {
+    "easy": {
+     "tldr": "軸受やシールの中の流体が引き起こす軸の自励振動「ホワール」と「ホイップ」を、式と実験の両方で調べた研究です。",
+     "problem": "回転が低いときに起きるホワールと、高いときのホイップは、別々の原因だと誤解されがちだと著者は指摘しています。",
+     "method": "2枚の円板をつけた軸の片側を油の軸受で支え、回転を上げながら、何か所かで振れを測りました。あわせて、2つのモードをもつ軸のモデルで考えました。",
+     "result": "どちらも同じ流体の力から生じ、実験では1次モードのホイップの振れがホワールよりずっと大きくなりました。",
+     "limit": "1台の実験装置の2つの配置の結果です。式は見通しをよくするため、不つりあいなどを省いています。"
+    },
+    "std": {
+     "tldr": "流体潤滑軸受・シールに起因する自励振動（ホワール／ホイップ）のモードを、2モードのロータモデルと最低次モード中心の実験で示した論文。",
+     "problem": "ロータと周囲の流体を1つの系として見ると振動モードは連成し、ホワールからホイップへは滑らかに移る。両者が別の原因だという考えは根拠がないとする。",
+     "method": "円周方向の流れの強さに基づく流体力モデル（周方向平均速度比λ）で線形固有値と安定しきい値を近似し、非線形モデルで自励振動を扱う。実験は0.375インチ軸・円板2枚・油潤滑円筒軸受で、円板位置を2通りに変えて測定。",
+     "result": "安定のしきい値はλに反比例し、不安定が始まる速度は固有振動数÷λより低い。実験では1次・2次のホワールと1次ホイップなどを確認し、1次ホイップの振幅はホワールよりずっと大きかった。",
+     "limit": "解析では不つりあい、半径方向荷重、流体慣性などを省略。適用は半径方向荷重の軽い軸を前提とする。パラメータ同定は部分的で、一般的な方法ではないとしている。"
+    },
+    "expert": {
+     "tldr": "1つの不安定源（軸受／シール）をもつ2モード等方ロータの固有値問題を解き、whirl／whip の周波数・onset・モード形を示し、起動実験で対照。多モードへの一般化も与える。",
+     "problem": "軽荷重軸の Bolotin／Black 流の流体力モデルに基づく一連の研究の続き。",
+     "method": "流体力は radial stiffness K_B、damping D、周方向速度比 λ と非線形剛性 ψ。zeroth 近似で ω1≈λΩ、ω2,3≈ω_ni。式(10)(11)で onset／cessation を与え、図式解で K3・K4・K_B の影響を読む。",
+     "result": "onset は減衰に依存せず（式(10)の近似）、cessation は減衰が大きいほど低下。K_B 増で onset は上昇、K3 増（M2 が不安定源に近づく）で低下。ロータ／シール系では K3=K_B+K4 付近（シールが第2モード質量と右側軸受のほぼ中間）で onset が最も高いとする。実験データは case 1／2 で ω_n1=1677／1400、ω_n2=5200／6300、Ω_ST1=2000／2500、Ω_ST2=8800／8000 rpm、λ=0.48。",
+     "limit": "同定は4式・7未知数で、剛性/質量比は質量比μの関数としてしか定まらず、正値条件は case 1 で 1.92<μ<10.8、case 2 で 1.98<μ<19.9。摂動試験ならより信頼できる同定データが得られるはずだとする。"
+    }
+   },
+   "sections": [
+    {
+     "heading": "問題意識（1章）",
+     "body": {
+      "easy": "流体による軸の自励振動は、論文の時点で60年以上前から知られていました。軸と流体を一体で見ると、ホワールとホイップは同じ源から生じると著者は述べます。",
+      "std": "歳差の向きは常に前向き。低速で生じた不安定は剛体または1次の横振動モードのホワールとなり、速度上昇とともに1次のホイップへ滑らかに移る。高速ではより高次のホワール／ホイップも起こり得る。",
+      "expert": "潤滑の古典文献は剛体ロータのホワールを、シールの文献はホイップのみを扱いがちで、両者が別系統の現象だという誤解を生んだとする。"
+     }
+    },
+    {
+     "heading": "モデルと固有値（2.1）",
+     "body": {
+      "easy": "ホワールの振動数は回転速度にほぼ比例し、ホイップの振動数は軸の固有振動数の近くにとどまります。",
+      "std": "ホワール振動数は λΩ にほぼ比例し、ホイップ振動数は回転速度に依存しない。交差する付近では直線が双曲線になり、ホワールとホイップが滑らかに入れ替わる。不安定の開始速度は固有振動数の1/λ倍より低く、λ=0.5なら2倍が目安になる。λはスワールブレーキや旋回を打ち消す噴射で変えられる。",
+      "expert": "回転速度が1次固有振動数の2倍に達すると起こり得るのは whip のみで、これがシールでは whip だけが語られやすい理由だとする。倍率 1/λ は実際にはめったに2ではなく、周方向流れの条件で決まる。"
+     }
+    },
+    {
+     "heading": "モード形と自励振動（2.2–3章）",
+     "body": {
+      "easy": "1次のホワールでは軸全体が同じ向きに振れ、2次のホワールでは2つの円板の位置が反対向きに振れます。",
+      "std": "1次ホワールは軸全体が同位相、2次ホワールは2つのモード質量が逆位相（減衰を無視）。振れは不安定源より位相が遅れ、この性質は機械列で不安定源の軸方向位置を特定する方法の基礎になっている。多モードの場合も、不安定が固有振動数の1/λ倍より低い速度で始まり、λや剛性で制御できるという特徴は実質的に同じ。",
+      "expert": "不安定開始後は厳密な円形周期解があり、非線形代数方程式で振動数・振幅・位相が定まる。自励振動数はホワール／ホイップの固有振動数にごく近い。"
+     }
+    },
+    {
+     "heading": "実験（4.1–4.2）",
+     "body": {
+      "easy": "円板を離して置いた場合と、中央寄りに置いた場合を比べました。中央寄りでは最初の不安定が起きる回転数が高くなりました。",
+      "std": "軸受は片側が比較的剛い滑り軸受、反対側が油潤滑の円筒軸受（直径1.5インチ、半径すきま6 mil、T10油）。円板を中央へ寄せると1次固有振動数は下がり2次は上がり、1回目の不安定開始は高く、2回目は低くなった。両ケースとも1次ホイップの振幅はホワールより大きかった。",
+      "expert": "case 1 の代表点は1次ホワール 2440 rpm／1170 cpm、1次ホイップ 3800 rpm／1700 cpm。case 2 は 2500／1200、4000／1400。ホワール時の軌道は円（case 2 の1次を除く）でホイップより小さく、ホイップ周波数でフィルタした軌道は系の異方性を反映して楕円。両ケースで whip の終息と2次ホワールの開始が同時だが、他の系の法則ではないと断っている。"
+     }
+    },
+    {
+     "heading": "パラメータ同定（4.3）",
+     "body": {
+      "easy": "実験で読んだ固有振動数や不安定が始まる回転数から、軸の性質を一部だけ見積もる方法を示しています。",
+      "std": "起動試験の固有振動数と開始速度から、2モードモデルの剛性と質量の比を部分的に求める。",
+      "expert": "未知数が式より多いため、剛性/質量比はモード質量比の関数として示される。方法の一般性は主張せず、モードモデル化が実行可能で簡単、主な動的特徴を表すことを示すにとどまる。"
+     }
+    }
+   ],
+   "quotes": [
+    {
+     "text": "When the rotating shaft and surrounding fluid involved in motion are considered, however, as one system, it is evident that vibration modes interact.",
+     "textJa": "しかし、回転軸と、ともに運動する周囲の流体を1つの系として考えれば、振動モードが相互に作用することは明らかである。",
+     "where": "Introduction（277頁）"
+    },
+    {
+     "text": "In both considered cases, rotor first mode whip vibration amplitudes were much higher than in the whirl modes.",
+     "textJa": "検討した両ケースとも、ロータの1次モードのホイップ振動の振幅は、ホワールモードの場合よりずっと大きかった。",
+     "where": "4.2 Experimental Results（286頁）"
+    }
+   ],
+   "figures": [
+    {
+     "type": "concept",
+     "src": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 300' font-family='sans-serif'><rect width='600' height='300' fill='#faf9f5'/><text x='300' y='26' font-size='14' text-anchor='middle' fill='#1a5e54'>ホワールとホイップの移り変わり（本文の記述）</text><rect x='20' y='40' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='58' font-size='12' fill='#1a5e54'>低い回転速度：ホワール</text><text x='34' y='74' font-size='11' fill='#555'>振動数はおよそ λ×回転速度（回転に比例して上がる）</text><rect x='20' y='90' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='108' font-size='12' fill='#1a5e54'>固有振動数に近づく</text><text x='34' y='124' font-size='11' fill='#555'>滑らかに移行する</text><rect x='20' y='140' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='158' font-size='12' fill='#1a5e54'>ホイップ</text><text x='34' y='174' font-size='11' fill='#555'>振動数は固有振動数の近くにとどまる</text><rect x='20' y='190' width='560' height='42' rx='4' fill='#e8f1ef' stroke='#1a5e54'/><text x='34' y='208' font-size='12' fill='#1a5e54'>さらに高速</text><text x='34' y='224' font-size='11' fill='#555'>高次モードのホワール・ホイップが起こり得る</text><text x='300' y='282' font-size='11' text-anchor='middle' fill='#c46a3a'>模式・実データではない</text></svg>",
+     "caption": "本文の記述を整理した図（模式・実データではない。論文の図ではない）。",
+     "credit": "",
+     "creditUrl": ""
+    }
+   ],
+   "numbers": [
+    {
+     "v": "0.48",
+     "l": "実験データ表の周方向平均速度比λ（2ケースとも）"
+    },
+    {
+     "v": "2000 / 8800 rpm",
+     "l": "case 1の1次・2次の不安定開始速度"
+    },
+    {
+     "v": "2500 / 8000 rpm",
+     "l": "case 2の1次・2次の不安定開始速度"
+    }
+   ],
+   "terms": [
+    {
+     "term": "ホワール",
+     "def": "軸の中心が回るように振れ回る運動。流体起因のホワールは、振動数が回転速度にほぼ比例する。（一般的な説明）"
+    },
+    {
+     "term": "ホイップ",
+     "def": "流体起因の自励振動のうち、振動数がロータの固有振動数の近くに固定されたもの。（一般的な説明）"
+    },
+    {
+     "term": "流体周方向平均速度比",
+     "def": "軸受やシールのすきまの流体が周方向に回る平均の速さを、軸の回転の速さに対する割合で表した値。（一般的な説明）"
+    },
+    {
+     "term": "固有振動数",
+     "def": "構造が外力なしで自由に振動するときの振動数。（一般的な説明）"
+    },
+    {
+     "term": "不安定開始速度(OIS)",
+     "def": "回転を上げていって、自励振動が現れ始める速度。（一般的な説明）"
+    },
+    {
+     "term": "軌道（オービット）",
+     "def": "軸の中心が描く運動の跡。（一般的な説明）"
+    },
+    {
+     "term": "前方ホワール",
+     "def": "回転と同じ向きに振れ回る運動。（一般的な説明）"
+    },
+    {
+     "term": "モード",
+     "def": "構造が振動するときの、固有の振れの形。（一般的な説明）"
+    }
+   ],
+   "trivia": [
+    {
+     "label": "所属",
+     "text": {
+      "easy": "著者は、ネバダ州にある Bently の回転体力学の研究会社に所属していました。",
+      "std": "著者の所属は Bently Rotor Dynamics Research Corporation（ネバダ州ミンデン）です。",
+      "expert": "Bently Rotor Dynamics Research Corporation, Minden, Nevada。実験では Keyphasor パルスと XY の近接変位計を使っている。"
+     }
+    }
+   ],
+   "deepDive": [
+    {
+     "title": "λを変えれば、しきい値が動く",
+     "body": {
+      "easy": "流体が軸と一緒に回る速さが小さいほど、不安定が起きる回転数は高くなる、というのがこの式の読み方です。",
+      "std": "著者は、すべての安定しきい値が周方向速度比λに反比例すると述べます。スワールブレーキや旋回を打ち消す噴射はλを大きく変え得ます。流体の半径方向剛性が大きいほど開始速度は上がります。",
+      "expert": "式(10)の図式解では、K4 が小さい（ロータ/軸受モデル）ほど onset が低くなりホワール域に入りやすい。モード質量 M2 を不安定源に近づける向きの K3 増加は onset を下げる。"
+     }
+    }
+   ],
+   "related": [
+    {
+     "tag": "原文（NASA NTRS・全文）",
+     "title": "Muszynska (1994) 会議録版",
+     "url": "https://ntrs.nasa.gov/citations/19940029685"
+    },
+    {
+     "tag": "本文が引く先行研究",
+     "title": "Muszynska, Whirl and whip—Rotor/bearing stability problems (1986)",
+     "url": "https://doi.org/10.1016/s0022-460x(86)80146-8"
     }
    ]
   }
